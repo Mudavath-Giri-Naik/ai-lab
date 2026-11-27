@@ -1,40 +1,14 @@
-# Day 9 AI Engineering
+# Day 10 practical exercises
+Extract into E:\ai-lab\day10 (or a separate folder). From E:\ai-lab run:
 
-## Windows setup
+    uv add numpy pandas scikit-learn matplotlib joblib
+    uv run python day10/day10.py metrics
+    uv run python day10/day10.py tickets
 
-Open a PowerShell terminal in VS Code. If you just installed uv or updated your user PATH, restart VS Code so the integrated terminal inherits it.
+No API key needed. If your instructor supplies the ticket CSV, use:
 
-```powershell
-Set-Location E:\ai-lab
-uv --version
-uv python install 3.12
-uv python pin 3.12
-uv sync --locked
-uv run python --version
-```
+    uv run python day10/day10.py tickets --tickets "E:\path\tickets.csv"
 
-On first setup, copy `.env.example` to `.env` only if `.env` does not already exist. Set `GEMINI_API_KEY` in that private file. The optional `GEMINI_BASE_URL` and `GEMINI_MODEL` override the defaults in `src/ai_lab/config.py`.
+CSV must have text and priority columns. Map column names explicitly if needed. Default data is locally generated synthetic data, not the instructor dataset. Outputs are written beside the script in outputs/. The 20 error rows are real misclassifications from the run; review the observations against the actual descriptions. If fewer than 20 errors exist with instructor data, report the actual number without inventing errors. Keep ticket_test_set.csv for Day 11. Only load trusted joblib models.
 
-## Exercises
-
-```powershell
-uv run python diagnostic.py
-uv run python practice.py
-uv run jupyter nbconvert --to notebook --execute --inplace overfitting.ipynb
-uv run jupyter notebook overfitting.ipynb
-```
-
-The diagnostic sends one live HTTPX request to Google's OpenAI-compatible Gemini endpoint, validates the returned ticket with Pydantic, and prints its JSON. HTTP 429 indicates a rate limit or quota issue. HTTP 503 indicates temporary unavailability. Each rerun sends a new request.
-
-The practice script validates example tickets and times the same five simulated calls sequentially and concurrently. The notebook compares training and held-out prediction errors on a seeded dataset. Use Ctrl+C in the Jupyter terminal and confirm shutdown when finished.
-
-## Project checks
-
-```powershell
-uv run ruff check .
-uv run pytest -v
-uv run pre-commit install
-uv run pre-commit run --all-files
-```
-
-The async HTTP client in `src/ai_lab/client.py` uses a five-second timeout and at most three attempts. The automated HTTP tests use mocked responses and work offline.
+Screenshots: metrics terminal; overfitting.png; evaluation_curves.png; tickets terminal; error_analysis.csv and model card may be submitted as files instead of extra screenshots. Reference results are included as a text log; rerun locally and update the report if results differ.

@@ -1,0 +1,15 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- E:\ai-lab\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: E:\ai-lab
+configfile: pyproject.toml
+plugins: anyio-4.16.0, platformdirs-4.14.8
+collecting ... collected 5 items
+
+day12/test_rag.py::test_cosine PASSED                                    [ 20%]
+day12/test_rag.py::test_documents PASSED                                 [ 40%]
+day12/test_rag.py::test_cache PASSED                                     [ 60%]
+day12/test_rag.py::test_metadata_and_smoke PASSED                        [ 80%]
+day12/test_rag.py::test_evaluation_output PASSED                         [100%]
+
+============================== 5 passed in 2.24s ==============================

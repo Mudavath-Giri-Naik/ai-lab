@@ -1,0 +1,67 @@
+DAY 12 - EMBEDDINGS AND RAG
+Mode: TF-IDF / SQLite / extractive baseline
+20 sentences embedded; dimension: 466
+10-sentence cosine matrix:
+[[1.   0.6  0.   0.   0.   0.   0.   0.   0.   0.  ]
+ [0.6  1.   0.   0.   0.   0.   0.   0.   0.   0.  ]
+ [0.   0.   1.   0.32 0.   0.   0.   0.   0.   0.  ]
+ [0.   0.   0.32 1.   0.   0.   0.   0.07 0.   0.  ]
+ [0.   0.   0.   0.   1.   0.   0.   0.   0.   0.1 ]
+ [0.   0.   0.   0.   0.   1.   0.   0.   0.   0.  ]
+ [0.   0.   0.   0.   0.   0.   1.   0.24 0.   0.  ]
+ [0.   0.   0.   0.07 0.   0.   0.24 1.   0.   0.  ]
+ [0.   0.   0.   0.   0.   0.   0.   0.   1.   0.21]
+ [0.   0.   0.   0.   0.1  0.   0.   0.   0.21 1.  ]]
+Closest pair: S17 and S18; cosine=0.6557
+Refund / reimbursement context similarity: 0.6043
+Standalone words similarity: 0.0000
+Nearest neighbours (20 sentences):
+S01 -> S02: 0.6043
+S02 -> S01: 0.6043
+S03 -> S04: 0.3176
+S04 -> S03: 0.3176
+S05 -> S10: 0.1011
+S06 -> S01: 0.0000
+S07 -> S08: 0.2441
+S08 -> S07: 0.2441
+S09 -> S10: 0.2063
+S10 -> S09: 0.2063
+S11 -> S12: 0.2053
+S12 -> S11: 0.2053
+S13 -> S14: 0.4863
+S14 -> S13: 0.4863
+S15 -> S16: 0.2840
+S16 -> S15: 0.2840
+S17 -> S18: 0.6557
+S18 -> S17: 0.6557
+S19 -> S20: 0.4777
+S20 -> S19: 0.4777
+Embedding cache check: True API batches this run: 0
+
+VECTOR STORE
+Markdown files: 20 Chunks persisted: 20 Threshold: 0.15
+3 filtered queries:
+annual leave days | HR | annual_leave:1=0.694, sick_leave:1=0.265, training:1=0.068
+account password length | IT | passwords:1=0.282, visitor_access:1=0.000, vpn:1=0.000
+travel reimbursement claims | HR | travel_expenses:1=0.494, annual_leave:1=0.000, sick_leave:1=0.000
+
+POLICY Q&A - 15 QUESTION SMOKE TEST
+01 PASS | How many annual leave days are provided? | citations=annual_leave:1 | top=0.694
+02 PASS | How many sick leave days are provided? | citations=sick_leave:1 | top=0.726
+03 PASS | How many days per week is remote work permitted? | citations=remote_work:1 | top=0.643
+04 PASS | What is the deadline for travel reimbursement claims? | citations=travel_expenses:1 | top=0.494
+05 PASS | When must new employees finish onboarding? | citations=onboarding:1 | top=0.623
+06 PASS | What is the annual learning allowance? | citations=training:1 | top=0.623
+07 PASS | What is the standard notice period? | citations=notice_period:1 | top=0.772
+08 PASS | What are the core working hours? | citations=attendance:1 | top=0.456
+09 PASS | What is the minimum account password length? | citations=passwords:1 | top=0.282
+10 PASS | When must suspected phishing emails be reported? | citations=incidents:1 | top=0.554
+11 PASS | How often must work files be backed up? | citations=backups:1 | top=0.415
+12 PASS | When is standard laptop replacement scheduled? | citations=devices:1 | top=0.602
+13 PASS | What is the capital of Australia? | citations=none | top=0.000
+14 PASS | Who won the 2011 cricket world cup? | citations=none | top=0.000
+15 PASS | What is the recipe for chocolate cake? | citations=none | top=0.000
+Correct: 15 / 15
+Unanswerable correct: 3 / 3
+Evidence: /mnt/data/day12_build/day12/outputs/local_smoke_test.json
+Local baseline is not an LLM or Chroma evaluation.

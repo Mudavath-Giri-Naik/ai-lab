@@ -1,0 +1,5 @@
+outputs/chroma/
+outputs/cache_*.json
+outputs/*.sqlite3
+outputs/llm_cache.json
+__pycache__/

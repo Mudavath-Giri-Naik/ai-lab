@@ -1,0 +1,6 @@
+.env
+.env.*
+tickets_labelled.csv
+outputs/
+__pycache__/
+.pytest_cache/

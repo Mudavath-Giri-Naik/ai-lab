@@ -1,0 +1,42 @@
+Pipeline: StandardScaler + LogisticRegression
+Best parameters: {'logisticregression__C': 1}
+CV recall: 0.9562
+Logistic Regression 5-fold accuracy: mean=0.9789, std=0.0088
+Random Forest 5-fold accuracy: mean=0.9554, std=0.0227
+Test classification report (default threshold):
+               precision    recall  f1-score   support
+
+      benign       0.99      0.99      0.99        90
+   malignant       0.98      0.98      0.98        53
+
+    accuracy                           0.99       143
+   macro avg       0.99      0.99      0.99       143
+weighted avg       0.99      0.99      0.99       143
+
+Threshold: 0.5382; training OOF recall: 0.9434; held-out recall: 0.9811
+First depth with train-test gap >= 5 percentage points: 5
+Saved evaluation_curves.png and overfitting.png
+Data: Locally generated synthetic tickets (not instructor-provided)
+Train=448, Test=152, CV macro F1=0.7967 +/- 0.0520
+              precision    recall  f1-score   support
+
+        high       0.76      0.91      0.83        35
+         low       0.89      0.78      0.83        74
+      medium       0.71      0.74      0.73        43
+
+    accuracy                           0.80       152
+   macro avg       0.79      0.81      0.80       152
+weighted avg       0.81      0.80      0.80       152
+
+Confusion matrix:
+ [[32  0  3]
+ [ 6 58 10]
+ [ 4  7 32]]
+Misclassified examples saved: 20
+priority predicted                                     text
+  medium       low       request a new mouse; needs review;
+     low    medium         vpn disconnecting; needs review;
+     low      high           database outage; needs review;
+  medium       low change display theme; reported by staff;
+     low    medium printer not responding; support request;
+Saved model, model card, test set and error analysis.

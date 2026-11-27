@@ -1,0 +1,178 @@
+[
+  {
+    "question": "How many annual leave days are provided?",
+    "answer": "Employees receive 18 days of annual leave per calendar year.",
+    "citations": [
+      "annual_leave:1"
+    ],
+    "correct": true,
+    "top_hits": [
+      {
+        "id": "annual_leave:1",
+        "score": 0.8041499853134155
+      },
+      {
+        "id": "sick_leave:1",
+        "score": 0.6935068964958191
+      },
+      {
+        "id": "notice_period:1",
+        "score": 0.6549792289733887
+      }
+    ]
+  },
+  {
+    "question": "How many sick leave days are provided?",
+    "answer": "Employees receive 10 days of sick leave per calendar year.",
+    "citations": [
+      "sick_leave:1"
+    ],
+    "correct": true,
+    "top_hits": [
+      {
+        "id": "sick_leave:1",
+        "score": 0.7967097163200378
+      },
+      {
+        "id": "annual_leave:1",
+        "score": 0.6870892643928528
+      },
+      {
+        "id": "remote_work:1",
+        "score": 0.642136812210083
+      }
+    ]
+  },
+  {
+    "question": "How many days per week is remote work permitted?",
+    "answer": "Remote work is permitted up to two days per week.",
+    "citations": [
+      "remote_work:1"
+    ],
+    "correct": true,
+    "top_hits": [
+      {
+        "id": "remote_work:1",
+        "score": 0.8366208672523499
+      },
+      {
+        "id": "attendance:1",
+        "score": 0.6658426523208618
+      },
+      {
+        "id": "sick_leave:1",
+        "score": 0.6317746639251709
+      }
+    ]
+  },
+  {
+    "question": "What is the deadline for travel reimbursement claims?",
+    "answer": "Travel reimbursement claims must be submitted within 30 calendar days of the trip.",
+    "citations": [
+      "travel_expenses:1"
+    ],
+    "correct": true,
+    "top_hits": [
+      {
+        "id": "travel_expenses:1",
+        "score": 0.8550595641136169
+      },
+      {
+        "id": "notice_period:1",
+        "score": 0.5800217390060425
+      },
+      {
+        "id": "meeting_rooms:1",
+        "score": 0.5748730897903442
+      }
+    ]
+  },
+  {
+    "question": "When must new employees finish onboarding?",
+    "answer": "New employees must finish onboarding within 10 working days of joining.",
+    "citations": [
+      "onboarding:1"
+    ],
+    "correct": true,
+    "top_hits": [
+      {
+        "id": "onboarding:1",
+        "score": 0.8187875747680664
+      },
+      {
+        "id": "notice_period:1",
+        "score": 0.6592497825622559
+      },
+      {
+        "id": "remote_work:1",
+        "score": 0.6186671257019043
+      }
+    ]
+  },
+  {
+    "question": "What is the annual learning allowance?",
+    "answer": "The annual learning allowance is INR 12000 per employee.",
+    "citations": [
+      "training:1"
+    ],
+    "correct": true,
+    "top_hits": [
+      {
+        "id": "training:1",
+        "score": 0.8241024613380432
+      },
+      {
+        "id": "annual_leave:1",
+        "score": 0.6076674461364746
+      },
+      {
+        "id": "security_training:1",
+        "score": 0.6072125434875488
+      }
+    ]
+  },
+  {
+    "question": "What is the standard notice period?",
+    "answer": "The standard notice period is 30 calendar days.",
+    "citations": [
+      "notice_period:1"
+    ],
+    "correct": true,
+    "top_hits": [
+      {
+        "id": "notice_period:1",
+        "score": 0.8226555585861206
+      },
+      {
+        "id": "annual_leave:1",
+        "score": 0.6350340843200684
+      },
+      {
+        "id": "onboarding:1",
+        "score": 0.6193473935127258
+      }
+    ]
+  },
+  {
+    "question": "What are the core working hours?",
+    "answer": "Core working hours are from 10 AM to 4 PM on working days.",
+    "citations": [
+      "attendance:1"
+    ],
+    "correct": true,
+    "top_hits": [
+      {
+        "id": "attendance:1",
+        "score": 0.7709031701087952
+      },
+      {
+        "id": "remote_work:1",
+        "score": 0.6636534929275513
+      },
+      {
+        "id": "annual_leave:1",
+        "score": 0.6191149353981018
+      }
+    ]
+  }
+]

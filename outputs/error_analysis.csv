@@ -1,0 +1,21 @@
+text,priority,predicted,observation
+request a new mouse; needs review;,medium,low,"Low/medium boundary unclear; add impact, affected users and workaround details."
+vpn disconnecting; needs review;,low,medium,"Low/medium boundary unclear; add impact, affected users and workaround details."
+database outage; needs review;,low,high,Urgency overestimated; verify whether the described issue matches the assigned priority.
+change display theme; reported by staff;,medium,low,"Low/medium boundary unclear; add impact, affected users and workaround details."
+printer not responding; support request;,low,medium,"Low/medium boundary unclear; add impact, affected users and workaround details."
+printer not responding; support request;,low,medium,"Low/medium boundary unclear; add impact, affected users and workaround details."
+printer not responding; support request;,high,medium,Urgent ticket underestimated; check impact and severity context.
+production unavailable; needs review;,medium,high,Urgency overestimated; verify whether the described issue matches the assigned priority.
+printer not responding; support request;,low,medium,"Low/medium boundary unclear; add impact, affected users and workaround details."
+security incident; customer reported;,medium,high,Urgency overestimated; verify whether the described issue matches the assigned priority.
+request a new mouse; customer reported;,medium,low,"Low/medium boundary unclear; add impact, affected users and workaround details."
+change display theme; reported by staff;,medium,low,"Low/medium boundary unclear; add impact, affected users and workaround details."
+application running slowly; needs review;,low,medium,"Low/medium boundary unclear; add impact, affected users and workaround details."
+printer not responding; support request;,low,medium,"Low/medium boundary unclear; add impact, affected users and workaround details."
+production unavailable; needs review;,low,high,Urgency overestimated; verify whether the described issue matches the assigned priority.
+vpn disconnecting; reported by staff;,low,medium,"Low/medium boundary unclear; add impact, affected users and workaround details."
+printer not responding; support request;,low,medium,"Low/medium boundary unclear; add impact, affected users and workaround details."
+request a new mouse; needs review;,medium,low,"Low/medium boundary unclear; add impact, affected users and workaround details."
+security incident; customer reported;,low,high,Urgency overestimated; verify whether the described issue matches the assigned priority.
+security incident; customer reported;,low,high,Urgency overestimated; verify whether the described issue matches the assigned priority.

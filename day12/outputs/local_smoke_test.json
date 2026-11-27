@@ -1,0 +1,326 @@
+[
+  {
+    "question": "How many annual leave days are provided?",
+    "answer": "Employees receive 18 days of annual leave per calendar year. Annual leave requests must be submitted through the HR portal at least five working days in advance.",
+    "citations": [
+      "annual_leave:1"
+    ],
+    "correct": true,
+    "top_hits": [
+      {
+        "id": "annual_leave:1",
+        "score": 0.6935699863860524
+      },
+      {
+        "id": "sick_leave:1",
+        "score": 0.26458374023934855
+      },
+      {
+        "id": "training:1",
+        "score": 0.06831039552403956
+      }
+    ]
+  },
+  {
+    "question": "How many sick leave days are provided?",
+    "answer": "Employees receive 10 days of sick leave per calendar year. A medical certificate is required for sick leave lasting more than two consecutive working days.",
+    "citations": [
+      "sick_leave:1"
+    ],
+    "correct": true,
+    "top_hits": [
+      {
+        "id": "sick_leave:1",
+        "score": 0.7257017190328211
+      },
+      {
+        "id": "annual_leave:1",
+        "score": 0.25576175344100294
+      },
+      {
+        "id": "attendance:1",
+        "score": 0.05063947894094431
+      }
+    ]
+  },
+  {
+    "question": "How many days per week is remote work permitted?",
+    "answer": "Remote work is permitted up to two days per week with manager approval. Employees must remain available during agreed working hours.",
+    "citations": [
+      "remote_work:1"
+    ],
+    "correct": true,
+    "top_hits": [
+      {
+        "id": "remote_work:1",
+        "score": 0.642545247469707
+      },
+      {
+        "id": "backups:1",
+        "score": 0.0762709077469405
+      },
+      {
+        "id": "annual_leave:1",
+        "score": 0.0518994195859125
+      }
+    ]
+  },
+  {
+    "question": "What is the deadline for travel reimbursement claims?",
+    "answer": "Travel reimbursement claims must be submitted within 30 calendar days of the trip. Attach itemized receipts and the approved travel request.",
+    "citations": [
+      "travel_expenses:1"
+    ],
+    "correct": true,
+    "top_hits": [
+      {
+        "id": "travel_expenses:1",
+        "score": 0.49406471893834825
+      },
+      {
+        "id": "annual_leave:1",
+        "score": 0.0
+      },
+      {
+        "id": "sick_leave:1",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "question": "When must new employees finish onboarding?",
+    "answer": "New employees must finish onboarding within 10 working days of joining. HR provides the onboarding checklist.",
+    "citations": [
+      "onboarding:1"
+    ],
+    "correct": true,
+    "top_hits": [
+      {
+        "id": "onboarding:1",
+        "score": 0.6229897184538297
+      },
+      {
+        "id": "attendance:1",
+        "score": 0.03580893985445401
+      },
+      {
+        "id": "passwords:1",
+        "score": 0.035086779030343226
+      }
+    ]
+  },
+  {
+    "question": "What is the annual learning allowance?",
+    "answer": "The annual learning allowance is INR 12000 per employee. Training purchases require manager approval before payment.",
+    "citations": [
+      "training:1"
+    ],
+    "correct": true,
+    "top_hits": [
+      {
+        "id": "training:1",
+        "score": 0.6228616546951768
+      },
+      {
+        "id": "annual_leave:1",
+        "score": 0.13208561645238756
+      },
+      {
+        "id": "security_training:1",
+        "score": 0.08263832400326455
+      }
+    ]
+  },
+  {
+    "question": "What is the standard notice period?",
+    "answer": "The standard notice period is 30 calendar days. HR must approve any changes to the notice period.",
+    "citations": [
+      "notice_period:1"
+    ],
+    "correct": true,
+    "top_hits": [
+      {
+        "id": "notice_period:1",
+        "score": 0.7715548918785755
+      },
+      {
+        "id": "devices:1",
+        "score": 0.08052838198293281
+      },
+      {
+        "id": "annual_leave:1",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "question": "What are the core working hours?",
+    "answer": "Core working hours are 10 AM to 4 PM on working days. Employees record attendance in the HR portal.",
+    "citations": [
+      "attendance:1"
+    ],
+    "correct": true,
+    "top_hits": [
+      {
+        "id": "attendance:1",
+        "score": 0.4561294006886117
+      },
+      {
+        "id": "remote_work:1",
+        "score": 0.17893468616235172
+      },
+      {
+        "id": "meeting_rooms:1",
+        "score": 0.06388371587294522
+      }
+    ]
+  },
+  {
+    "question": "What is the minimum account password length?",
+    "answer": "Account passwords must contain at least 12 characters. Employees must never share account passwords.",
+    "citations": [
+      "passwords:1"
+    ],
+    "correct": true,
+    "top_hits": [
+      {
+        "id": "passwords:1",
+        "score": 0.2816994226773834
+      },
+      {
+        "id": "annual_leave:1",
+        "score": 0.0
+      },
+      {
+        "id": "sick_leave:1",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "question": "When must suspected phishing emails be reported?",
+    "answer": "Suspected phishing emails must be reported to the IT security team within one hour. Do not open suspicious attachments.",
+    "citations": [
+      "incidents:1"
+    ],
+    "correct": true,
+    "top_hits": [
+      {
+        "id": "incidents:1",
+        "score": 0.5535666927821717
+      },
+      {
+        "id": "annual_leave:1",
+        "score": 0.0
+      },
+      {
+        "id": "sick_leave:1",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "question": "How often must work files be backed up?",
+    "answer": "Work files must be backed up every 24 hours to approved storage. Personal cloud accounts must not be used for work backups.",
+    "citations": [
+      "backups:1"
+    ],
+    "correct": true,
+    "top_hits": [
+      {
+        "id": "backups:1",
+        "score": 0.414848335716872
+      },
+      {
+        "id": "remote_work:1",
+        "score": 0.10064716582939916
+      },
+      {
+        "id": "annual_leave:1",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "question": "When is standard laptop replacement scheduled?",
+    "answer": "Standard laptop replacement is scheduled every four years. Faulty laptops may be assessed earlier by IT.",
+    "citations": [
+      "devices:1"
+    ],
+    "correct": true,
+    "top_hits": [
+      {
+        "id": "devices:1",
+        "score": 0.6022782311581173
+      },
+      {
+        "id": "notice_period:1",
+        "score": 0.05101240113401347
+      },
+      {
+        "id": "annual_leave:1",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "question": "What is the capital of Australia?",
+    "answer": "I don't know. The policy documents do not contain that information.",
+    "citations": [],
+    "correct": true,
+    "top_hits": [
+      {
+        "id": "annual_leave:1",
+        "score": 0.0
+      },
+      {
+        "id": "sick_leave:1",
+        "score": 0.0
+      },
+      {
+        "id": "remote_work:1",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "question": "Who won the 2011 cricket world cup?",
+    "answer": "I don't know. The policy documents do not contain that information.",
+    "citations": [],
+    "correct": true,
+    "top_hits": [
+      {
+        "id": "annual_leave:1",
+        "score": 0.0
+      },
+      {
+        "id": "sick_leave:1",
+        "score": 0.0
+      },
+      {
+        "id": "remote_work:1",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "question": "What is the recipe for chocolate cake?",
+    "answer": "I don't know. The policy documents do not contain that information.",
+    "citations": [],
+    "correct": true,
+    "top_hits": [
+      {
+        "id": "annual_leave:1",
+        "score": 0.0
+      },
+      {
+        "id": "sick_leave:1",
+        "score": 0.0
+      },
+      {
+        "id": "remote_work:1",
+        "score": 0.0
+      }
+    ]
+  }
+]
