@@ -1,0 +1,35 @@
+RAG evaluation: 30 questions; 27 answerable, 3 out of scope
+R01 PASS How many annual leave days are provided? | annual_leave:1
+R02 PASS How many sick leave days are provided? | sick_leave:1
+R03 PASS How many days per week is remote work permitted? | remote_work:1
+R04 PASS What is the deadline for travel reimbursement claims? | travel_expenses:1
+R05 PASS When must new employees finish onboarding? | onboarding:1
+R06 PASS What is the annual learning allowance? | training:1
+R07 PASS What is the standard notice period? | notice_period:1
+R08 PASS What are the core working hours? | attendance:1
+R09 PASS What is the minimum account password length? | passwords:1
+R10 PASS When must suspected phishing emails be reported? | incidents:1
+R11 PASS How often must work files be backed up? | backups:1
+R12 PASS When is standard laptop replacement scheduled? | devices:1
+R13 PASS What approval is needed to install software? | software:1
+R14 PASS How long are routine service desk records retained? | retention:1
+R15 PASS Maximum duration of a meeting room reservation? | meeting_rooms:1
+R16 PASS Is multi-factor authentication mandatory for all accounts? | mfa:1
+R17 PASS Where must visitors register? | visitor_access:1
+R18 PASS What is required for access to restricted systems? | acceptable_use:1
+R19 PASS How frequently is security awareness training required? | security_training:1
+R20 PASS What is required for remote access to internal applications? | vpn:1
+R21 PASS How far in advance must annual leave requests be submitted? | annual_leave:1
+R22 PASS When is a medical certificate required for sick leave? | sick_leave:1
+R23 PASS Who approves remote work? | remote_work:1
+R24 PASS What documents must accompany travel reimbursement claims? | travel_expenses:1
+R25 PASS Where should employees record attendance? | attendance:1
+R26 PASS Who handles deletion of service desk records? | retention:1
+R27 PASS Where are software requests submitted? | software:1
+R28 PASS What is the capital of Australia? | refused
+R29 PASS Who won the cricket world cup in 2011? | refused
+R30 PASS What is the recipe for chocolate cake? | refused
+Correct: 30/30 | refusals: 3/3 | MRR@3: 1.0000
+Retrieval + extractive answer p95: 0.324 ms | external API cost: $0
+First 10 actual outputs: failures by category: 0
+Judge calibration set: 20 reference-labelled cases (10 actual, 10 controlled negatives)

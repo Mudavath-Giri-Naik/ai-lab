@@ -1,0 +1,266 @@
+[
+  {
+    "id": "R01",
+    "question": "How many annual leave days are provided?",
+    "source": "annual_leave",
+    "expected": "18 days",
+    "relevant": [
+      "annual_leave:1"
+    ]
+  },
+  {
+    "id": "R02",
+    "question": "How many sick leave days are provided?",
+    "source": "sick_leave",
+    "expected": "10 days",
+    "relevant": [
+      "sick_leave:1"
+    ]
+  },
+  {
+    "id": "R03",
+    "question": "How many days per week is remote work permitted?",
+    "source": "remote_work",
+    "expected": "two days",
+    "relevant": [
+      "remote_work:1"
+    ]
+  },
+  {
+    "id": "R04",
+    "question": "What is the deadline for travel reimbursement claims?",
+    "source": "travel_expenses",
+    "expected": "30 calendar days",
+    "relevant": [
+      "travel_expenses:1"
+    ]
+  },
+  {
+    "id": "R05",
+    "question": "When must new employees finish onboarding?",
+    "source": "onboarding",
+    "expected": "10 working days",
+    "relevant": [
+      "onboarding:1"
+    ]
+  },
+  {
+    "id": "R06",
+    "question": "What is the annual learning allowance?",
+    "source": "training",
+    "expected": "12000",
+    "relevant": [
+      "training:1"
+    ]
+  },
+  {
+    "id": "R07",
+    "question": "What is the standard notice period?",
+    "source": "notice_period",
+    "expected": "30 calendar days",
+    "relevant": [
+      "notice_period:1"
+    ]
+  },
+  {
+    "id": "R08",
+    "question": "What are the core working hours?",
+    "source": "attendance",
+    "expected": "10 AM to 4 PM",
+    "relevant": [
+      "attendance:1"
+    ]
+  },
+  {
+    "id": "R09",
+    "question": "What is the minimum account password length?",
+    "source": "passwords",
+    "expected": "12 characters",
+    "relevant": [
+      "passwords:1"
+    ]
+  },
+  {
+    "id": "R10",
+    "question": "When must suspected phishing emails be reported?",
+    "source": "incidents",
+    "expected": "one hour",
+    "relevant": [
+      "incidents:1"
+    ]
+  },
+  {
+    "id": "R11",
+    "question": "How often must work files be backed up?",
+    "source": "backups",
+    "expected": "24 hours",
+    "relevant": [
+      "backups:1"
+    ]
+  },
+  {
+    "id": "R12",
+    "question": "When is standard laptop replacement scheduled?",
+    "source": "devices",
+    "expected": "four years",
+    "relevant": [
+      "devices:1"
+    ]
+  },
+  {
+    "id": "R13",
+    "question": "What approval is needed to install software?",
+    "source": "software",
+    "expected": "IT approval",
+    "relevant": [
+      "software:1"
+    ]
+  },
+  {
+    "id": "R14",
+    "question": "How long are routine service desk records retained?",
+    "source": "retention",
+    "expected": "12 months",
+    "relevant": [
+      "retention:1"
+    ]
+  },
+  {
+    "id": "R15",
+    "question": "Maximum duration of a meeting room reservation?",
+    "source": "meeting_rooms",
+    "expected": "two hours",
+    "relevant": [
+      "meeting_rooms:1"
+    ]
+  },
+  {
+    "id": "R16",
+    "question": "Is multi-factor authentication mandatory for all accounts?",
+    "source": "mfa",
+    "expected": "mandatory",
+    "relevant": [
+      "mfa:1"
+    ]
+  },
+  {
+    "id": "R17",
+    "question": "Where must visitors register?",
+    "source": "visitor_access",
+    "expected": "reception",
+    "relevant": [
+      "visitor_access:1"
+    ]
+  },
+  {
+    "id": "R18",
+    "question": "What is required for access to restricted systems?",
+    "source": "acceptable_use",
+    "expected": "written approval",
+    "relevant": [
+      "acceptable_use:1"
+    ]
+  },
+  {
+    "id": "R19",
+    "question": "How frequently is security awareness training required?",
+    "source": "security_training",
+    "expected": "12 months",
+    "relevant": [
+      "security_training:1"
+    ]
+  },
+  {
+    "id": "R20",
+    "question": "What is required for remote access to internal applications?",
+    "source": "vpn",
+    "expected": "VPN and multi-factor authentication",
+    "relevant": [
+      "vpn:1"
+    ]
+  },
+  {
+    "id": "R21",
+    "question": "How far in advance must annual leave requests be submitted?",
+    "source": "annual_leave",
+    "expected": "five working days",
+    "relevant": [
+      "annual_leave:1"
+    ]
+  },
+  {
+    "id": "R22",
+    "question": "When is a medical certificate required for sick leave?",
+    "source": "sick_leave",
+    "expected": "more than two consecutive working days",
+    "relevant": [
+      "sick_leave:1"
+    ]
+  },
+  {
+    "id": "R23",
+    "question": "Who approves remote work?",
+    "source": "remote_work",
+    "expected": "manager approval",
+    "relevant": [
+      "remote_work:1"
+    ]
+  },
+  {
+    "id": "R24",
+    "question": "What documents must accompany travel reimbursement claims?",
+    "source": "travel_expenses",
+    "expected": "itemized receipts and the approved travel request",
+    "relevant": [
+      "travel_expenses:1"
+    ]
+  },
+  {
+    "id": "R25",
+    "question": "Where should employees record attendance?",
+    "source": "attendance",
+    "expected": "HR portal",
+    "relevant": [
+      "attendance:1"
+    ]
+  },
+  {
+    "id": "R26",
+    "question": "Who handles deletion of service desk records?",
+    "source": "retention",
+    "expected": "Authorized administrators",
+    "relevant": [
+      "retention:1"
+    ]
+  },
+  {
+    "id": "R27",
+    "question": "Where are software requests submitted?",
+    "source": "software",
+    "expected": "service desk",
+    "relevant": [
+      "software:1"
+    ]
+  },
+  {
+    "id": "R28",
+    "question": "What is the capital of Australia?",
+    "source": null,
+    "expected": null,
+    "relevant": []
+  },
+  {
+    "id": "R29",
+    "question": "Who won the cricket world cup in 2011?",
+    "source": null,
+    "expected": null,
+    "relevant": []
+  },
+  {
+    "id": "R30",
+    "question": "What is the recipe for chocolate cake?",
+    "source": null,
+    "expected": null,
+    "relevant": []
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "status": "pending",
+  "note": "Hand-maintained; never written by harness.py or judge_live.py. A human reviewer must fill this in.",
+  "human_confirmed_by": null,
+  "human_confirmed_on": null,
+  "human_reviewed_ids": [],
+  "human_disagreements": [],
+  "assistant_precheck": {
+    "is_human_review": false,
+    "scope": "RAG outputs R01-R10 compared with the cited policy text, and the 20 reference labels in judge20_labels.json",
+    "result": "R01-R10 each state the policy fact and cite the matching policy file. The 10 'pass' labels (J01-J10) are consistent with the policy text. The 10 'fail' labels (J11-J20) are deliberately altered (wrong citation or fact removed) and are consistent with the 'source grounding' rubric. J12/J14/J16/J18/J20 keep the correct citation but drop the fact, so they fail on the answer content alone."
+  }
+}

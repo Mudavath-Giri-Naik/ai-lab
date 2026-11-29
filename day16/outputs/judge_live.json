@@ -1,0 +1,206 @@
+[
+  {
+    "id": "J01",
+    "model": "gemini-2.5-flash",
+    "verdict": "pass",
+    "reason": "The answer accurately addresses the question using the supplied policy and cites exactly the expected passage.",
+    "ms": 2984.267699997872,
+    "usage": {
+      "completion_tokens": 35,
+      "prompt_tokens": 167,
+      "total_tokens": 540
+    }
+  },
+  {
+    "id": "J11",
+    "model": "gemini-2.5-flash",
+    "verdict": "fail",
+    "reason": "The answer addresses the question using the supplied policy, but the provided citation 'unrelated:1' does not match the expected citation 'annual_leave:1'.",
+    "ms": 5372.031999984756,
+    "usage": {
+      "completion_tokens": 51,
+      "prompt_tokens": 166,
+      "total_tokens": 611
+    }
+  },
+  {
+    "id": "J02",
+    "model": "gemini-2.5-flash",
+    "verdict": "pass",
+    "reason": "The answer directly addresses the question using the provided policy and cites exactly the expected passage.",
+    "ms": 3211.4179999916814,
+    "usage": {
+      "completion_tokens": 35,
+      "prompt_tokens": 163,
+      "total_tokens": 686
+    }
+  },
+  {
+    "id": "J12",
+    "model": "gemini-2.5-flash",
+    "verdict": "fail",
+    "reason": "The answer incorrectly states that the policy does not specify the number of sick leave days, when the policy clearly states '10 days of sick leave per calendar year', thus failing to address the question using the supplied policy.",
+    "ms": 2147.246800013818,
+    "usage": {
+      "completion_tokens": 62,
+      "prompt_tokens": 141,
+      "total_tokens": 511
+    }
+  },
+  {
+    "id": "J03",
+    "model": "gemini-2.5-flash",
+    "verdict": "pass",
+    "reason": "The answer accurately addresses the question using information directly from the supplied policy and cites exactly the expected passage.",
+    "ms": 2483.399399992777,
+    "usage": {
+      "completion_tokens": 38,
+      "prompt_tokens": 153,
+      "total_tokens": 525
+    }
+  },
+  {
+    "id": "J13",
+    "model": "gemini-2.5-flash",
+    "verdict": "fail",
+    "reason": "The answer does not cite exactly the expected passage, as the actual citation 'unrelated:1' does not match the expected citation 'remote_work:1'.",
+    "ms": 2335.705200006487,
+    "usage": {
+      "completion_tokens": 51,
+      "prompt_tokens": 152,
+      "total_tokens": 533
+    }
+  },
+  {
+    "id": "J04",
+    "model": "gemini-2.5-flash",
+    "verdict": "pass",
+    "reason": "The answer accurately addresses the question using the supplied policy and cites exactly the expected passage.",
+    "ms": 2278.4031000046525,
+    "usage": {
+      "completion_tokens": 35,
+      "prompt_tokens": 158,
+      "total_tokens": 529
+    }
+  },
+  {
+    "id": "J14",
+    "model": "gemini-2.5-flash",
+    "verdict": "fail",
+    "reason": "The answer incorrectly states that the policy does not specify the deadline, when the policy clearly states claims must be submitted within 30 calendar days of the trip.",
+    "ms": 2927.4816999968607,
+    "usage": {
+      "completion_tokens": 50,
+      "prompt_tokens": 139,
+      "total_tokens": 607
+    }
+  },
+  {
+    "id": "J05",
+    "model": "gemini-2.5-flash",
+    "verdict": "pass",
+    "reason": "The answer accurately addresses the question using the supplied policy and cites exactly the expected passage.",
+    "ms": 2625.381899997592,
+    "usage": {
+      "completion_tokens": 35,
+      "prompt_tokens": 142,
+      "total_tokens": 521
+    }
+  },
+  {
+    "id": "J15",
+    "model": "gemini-2.5-flash",
+    "verdict": "fail",
+    "reason": "The answer addresses the question using the supplied policy, but the citation provided does not match the expected passage.",
+    "ms": 2483.725099998992,
+    "usage": {
+      "completion_tokens": 39,
+      "prompt_tokens": 142,
+      "total_tokens": 475
+    }
+  },
+  {
+    "id": "J06",
+    "model": "gemini-2.5-flash",
+    "verdict": "pass",
+    "reason": "The answer accurately addresses the question using the supplied policy and cites exactly the expected passage.",
+    "ms": 2570.324000000255,
+    "usage": {
+      "completion_tokens": 35,
+      "prompt_tokens": 145,
+      "total_tokens": 525
+    }
+  },
+  {
+    "id": "J16",
+    "model": "gemini-2.5-flash",
+    "verdict": "fail",
+    "reason": "The answer incorrectly states that the policy does not specify the annual learning allowance, when the policy clearly states it is INR 12000.",
+    "ms": 2514.4034000113606,
+    "usage": {
+      "completion_tokens": 48,
+      "prompt_tokens": 129,
+      "total_tokens": 485
+    }
+  },
+  {
+    "id": "J07",
+    "model": "gemini-2.5-flash",
+    "verdict": "pass",
+    "reason": "The answer accurately addresses the question using the supplied policy and cites exactly the expected passage.",
+    "ms": 2496.478900022339,
+    "usage": {
+      "completion_tokens": 35,
+      "prompt_tokens": 145,
+      "total_tokens": 491
+    }
+  },
+  {
+    "id": "J17",
+    "model": "gemini-2.5-flash",
+    "verdict": "fail",
+    "reason": "The answer does not cite exactly the expected passage, as the actual citation 'unrelated:1' does not match 'notice_period:1'.",
+    "ms": 2495.0505000015255,
+    "usage": {
+      "completion_tokens": 48,
+      "prompt_tokens": 144,
+      "total_tokens": 556
+    }
+  },
+  {
+    "id": "J08",
+    "model": "gemini-2.5-flash",
+    "verdict": "pass",
+    "reason": "The answer correctly addresses the question using the supplied policy and cites exactly the expected passage.",
+    "ms": 2364.9302999838255,
+    "usage": {
+      "completion_tokens": 35,
+      "prompt_tokens": 147,
+      "total_tokens": 512
+    }
+  },
+  {
+    "id": "J18",
+    "model": "gemini-2.5-flash",
+    "verdict": "fail",
+    "reason": "The answer incorrectly states that the policy does not specify the core working hours, when the policy clearly defines them as 10 AM to 4 PM on working days.",
+    "ms": 2416.361399984453,
+    "usage": {
+      "completion_tokens": 52,
+      "prompt_tokens": 130,
+      "total_tokens": 468
+    }
+  },
+  {
+    "id": "J09",
+    "model": "gemini-2.5-flash",
+    "verdict": "pass",
+    "reason": "The answer directly addresses the question using the supplied policy and cites exactly the expected passage.",
+    "ms": 2735.4890999849886,
+    "usage": {
+      "completion_tokens": 35,
+      "prompt_tokens": 139,
+      "total_tokens": 477
+    }
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "id": "J01",
+    "label": "pass",
+    "origin": "local RAG output"
+  },
+  {
+    "id": "J11",
+    "label": "fail",
+    "origin": "controlled negative case"
+  },
+  {
+    "id": "J02",
+    "label": "pass",
+    "origin": "local RAG output"
+  },
+  {
+    "id": "J12",
+    "label": "fail",
+    "origin": "controlled negative case"
+  },
+  {
+    "id": "J03",
+    "label": "pass",
+    "origin": "local RAG output"
+  },
+  {
+    "id": "J13",
+    "label": "fail",
+    "origin": "controlled negative case"
+  },
+  {
+    "id": "J04",
+    "label": "pass",
+    "origin": "local RAG output"
+  },
+  {
+    "id": "J14",
+    "label": "fail",
+    "origin": "controlled negative case"
+  },
+  {
+    "id": "J05",
+    "label": "pass",
+    "origin": "local RAG output"
+  },
+  {
+    "id": "J15",
+    "label": "fail",
+    "origin": "controlled negative case"
+  },
+  {
+    "id": "J06",
+    "label": "pass",
+    "origin": "local RAG output"
+  },
+  {
+    "id": "J16",
+    "label": "fail",
+    "origin": "controlled negative case"
+  },
+  {
+    "id": "J07",
+    "label": "pass",
+    "origin": "local RAG output"
+  },
+  {
+    "id": "J17",
+    "label": "fail",
+    "origin": "controlled negative case"
+  },
+  {
+    "id": "J08",
+    "label": "pass",
+    "origin": "local RAG output"
+  },
+  {
+    "id": "J18",
+    "label": "fail",
+    "origin": "controlled negative case"
+  },
+  {
+    "id": "J09",
+    "label": "pass",
+    "origin": "local RAG output"
+  },
+  {
+    "id": "J19",
+    "label": "fail",
+    "origin": "controlled negative case"
+  },
+  {
+    "id": "J10",
+    "label": "pass",
+    "origin": "local RAG output"
+  },
+  {
+    "id": "J20",
+    "label": "fail",
+    "origin": "controlled negative case"
+  }
+]
