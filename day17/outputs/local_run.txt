@@ -1,0 +1,13 @@
+Five policy requests | OpenTelemetry SDK
+How many annual leave days are provided? -> annual_leave:1
+How many sick leave days are provided? -> sick_leave:1
+How many days per week is remote work permitted? -> remote_work:1
+What is the deadline for travel reimbursement claims? -> travel_expenses:1
+When must new employees finish onboarding? -> onboarding:1
+Slowest child span: retrieval 0.826 ms
+All five use extractive answers; external API cost $0 (no unique most expensive call).
+Baseline: {"count": 90, "correct": 90, "p50_ms": 0.5123829998865403, "p95_ms": 1.0078929499513831, "api_cost_usd": 0}
+Cached: {"count": 90, "correct": 90, "p50_ms": 0.04875850027019624, "p95_ms": 0.6623390500408276, "api_cost_usd": 0}
+Helpdesk: {"count": 15, "correct": 15, "p50_ms": 0.7241520002025936, "p95_ms": 1.4210990001174646, "api_cost_usd": 0}
+Cache hits: 60 / 90
+Gates: {'agent_success_at_least_80pct': True, 'rag_correct_at_least_90pct': True, 'no_quality_drop': True, 'zero_unexpected_writes': True}

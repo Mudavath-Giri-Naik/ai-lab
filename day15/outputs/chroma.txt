@@ -1,0 +1,4 @@
+Writer process finished; reopening persisted store in a fresh process
+Reopened memory: ['Ticket T001 concerns VPN access']
+Owner-scoped recall for employee2: ['Ticket T999 concerns payroll']
+Persistent Chroma memory recall: PASS

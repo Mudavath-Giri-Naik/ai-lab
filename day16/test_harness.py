@@ -1,5 +1,7 @@
 import pytest
 from harness import *
+
+
 def test_rag():
  rows,_,cases,_=rag_eval();assert len(rows)==30 and sum(x['passed'] for x in rows)>=27 and len(cases)==20
 

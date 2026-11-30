@@ -1,0 +1,16 @@
+Gemini RAG answer evaluation - model gemini-3.5-flash-lite (30 labelled questions)
+Metric                          Baseline      Improved
+------------------------------------------------------
+Answers correct (strict)           29/30         30/30
+Answerable correct                 26/27         27/27
+Out-of-scope refused                 3/3           3/3
+Correct citation                   27/27         27/27
+Retrieval p50 (ms)                   0.4          65.8
+Generation p50 (ms)                  700           713
+End-to-end p50 (ms)                  701           770
+End-to-end p95 (ms)                 1211          1125
+Tokens in/out                   5284/779      5394/774
+Est. cost (USD)                   0.0035        0.0036
+
+Unique prompts sent: 56  |  total est. cost (unique calls): $0.0066
+Rates (USD per 1M tokens): input 0.3, output 2.5

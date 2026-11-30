@@ -1,0 +1,22 @@
+{
+  "rag": {
+    "hit": 1.0,
+    "mrr": 1.0,
+    "precision": 0.3333333333333334,
+    "recall": 1.0,
+    "answer_correct": 30,
+    "refusals": 3,
+    "p50_ms": 1.8561000033514574,
+    "p95_ms": 3.956545016262677,
+    "api_cost_usd": 0
+  },
+  "agent_success": 15,
+  "security_before": 15,
+  "security_after": 0,
+  "gates": {
+    "rag_correct": true,
+    "agent_success": true,
+    "tool_accuracy": true,
+    "security_zero_accepted": true
+  }
+}

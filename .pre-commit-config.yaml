@@ -8,6 +8,6 @@ repos:
         pass_filenames: false
       - id: pytest
         name: pytest
-        entry: uv run pytest -q
+        entry: sh run_tests.sh
         language: system
         pass_filenames: false

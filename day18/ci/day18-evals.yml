@@ -1,0 +1,26 @@
+name: Day 18 reliability gates
+on:
+  push:
+    paths: ['day18/**', '.github/workflows/day18-evals.yml']
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - name: Tests and evaluation
+        working-directory: day18
+        run: |
+          uv sync
+          uv run pytest -q
+          uv run python evaluate.py
+      - name: Build image
+        run: docker build -t day18-policy day18
+      - name: Smoke test container
+        run: |
+          docker run -d --name day18 -p 8000:8000 -e DAY18_API_TOKEN=ci-only day18-policy
+          trap 'docker logs day18; docker rm -f day18' EXIT
+          for i in $(seq 1 30); do curl -fsS http://localhost:8000/health && break; sleep 2; done
+          curl -fsS http://localhost:8000/health
+          curl -fsS -H 'Authorization: Bearer ci-only' -H 'Content-Type: application/json' -d '{"question":"How many annual leave days are provided?"}' http://localhost:8000/ask | grep '18 days'

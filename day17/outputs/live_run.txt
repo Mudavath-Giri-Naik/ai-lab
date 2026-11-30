@@ -1,0 +1,58 @@
+[11/30/26 10:57:29] INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     Processing request of type           server.py:733
+                             ListToolsRequest                                  
+[11/30/26 10:57:42] INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+[11/30/26 10:57:55] INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+{
+  "model": "gemini-2.5-flash",
+  "five_correct": 5,
+  "slowest_retrieval_or_generation": [
+    1737.9685000050813,
+    "generation",
+    5
+  ],
+  "most_expensive_call": 1,
+  "live_five_cost": 0.0016334,
+  "repeated_read_cost": 0,
+  "repeat_correct": 5,
+  "baseline_p95_ms": 1710.1668800169136,
+  "cache_p95_ms": 0.0009800074622035027,
+  "monthly_baseline_usd": 9.8004,
+  "monthly_trimmed_usd": 9.38028,
+  "monthly_trimmed_and_cached_usd": 5.6281680000000005,
+  "rates": {
+    "authorize": true,
+    "model": "gemini-2.5-flash",
+    "input_rate": 0.3,
+    "output_rate": 2.5,
+    "cached_rate": 0.03
+  },
+  "provider_cached_tokens": [
+    0,
+    0
+  ],
+  "agent_optimisation": {
+    "baseline": {
+      "correct": 3,
+      "count": 3,
+      "cost_per_task": 0.00023053333333333334,
+      "p95_ms": 13179.134819994215
+    },
+    "routed": {
+      "correct": 3,
+      "count": 3,
+      "cost_per_task": 0.0,
+      "p95_ms": 9.146110000438057
+    }
+  }
+}
+Confirm Langfuse UI contains the exported traces before claiming hosted verification.

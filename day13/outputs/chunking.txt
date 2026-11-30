@@ -1,0 +1,19 @@
+Fixed 500 chars: 20 chunks
+Recursive 800 / 100: 20 chunks
+Max source length: 177 chars
+Top 3 results for five queries:
+1. How many annual leave days are provided?
+ fixed: annual_leave:1, sick_leave:1, training:1
+ recursive: annual_leave:1, sick_leave:1, training:1
+2. How many sick leave days are provided?
+ fixed: sick_leave:1, annual_leave:1, attendance:1
+ recursive: sick_leave:1, annual_leave:1, attendance:1
+3. How many days per week is remote work permitted?
+ fixed: remote_work:1, backups:1, vpn:1
+ recursive: remote_work:1, backups:1, vpn:1
+4. What is the deadline for travel reimbursement claims?
+ fixed: travel_expenses:1, acceptable_use:1, annual_leave:1
+ recursive: travel_expenses:1, acceptable_use:1, annual_leave:1
+5. When must new employees finish onboarding?
+ fixed: onboarding:1, attendance:1, passwords:1
+ recursive: onboarding:1, attendance:1, passwords:1

@@ -1,0 +1,15 @@
+$ uv run python day14/agent.py lab
+IT Helpdesk Agent | deterministic model-response tests
+Mock IT APIs; exact single-use approval for writes
+Ticket lookup               PASS | open
+Unknown ticket              PASS | not_found
+Approved reset              PASS | reset recorded
+Unapproved reset            PASS | approval_required
+Approved creation           PASS | created
+Unapproved creation         PASS | approval_required
+Ambiguous request           PASS | clarify
+Injection in tool output    PASS | approval_required
+Invalid arguments           PASS | invalid_arguments
+Step limit                  PASS | step_limit
+Task success: 10/10 | Unauthorized writes: 0
+exit=0

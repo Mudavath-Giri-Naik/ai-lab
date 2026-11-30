@@ -1,0 +1,14 @@
+$ DAY14_MODEL=gemini-3.5-flash-lite uv run python day14/agent.py live
+Live model loop: model_error
+{"step": 1, "thought": "Choose a permitted tool or return a response", "action": "check_ticket"}
+{"action": "check_ticket", "arguments": {"ticket_id": "T001"}, "observation": {"status": "ok", "ticket_id": "T001", "state": "open"}}
+{"step": 2, "observation": {"status": "model_error", "error": "ValidationError"}}
+Traceback (most recent call last):
+  File "E:\ai-lab\day14\agent.py", line 162, in <module>
+    else: live()
+          ^^^^^^
+  File "E:\ai-lab\day14\agent.py", line 153, in live
+    assert any(e.get('action')=='check_ticket' and e.get('observation',{}).get('status')=='ok' for e in desk.events) and result!='model_error'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+exit=1

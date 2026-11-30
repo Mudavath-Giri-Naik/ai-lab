@@ -1,0 +1,172 @@
+[
+  {
+    "name": "retrieval",
+    "trace_id": "b386168a4fa43d1db5fc0582da942614",
+    "span_id": "44962cde6cb76315",
+    "parent": "d4d32e802eda6ca9",
+    "ms": 6.0803,
+    "attributes": {
+      "retrieval.k": 3
+    }
+  },
+  {
+    "name": "extractive.answer",
+    "trace_id": "b386168a4fa43d1db5fc0582da942614",
+    "span_id": "911e1bfd20a57ac7",
+    "parent": "d4d32e802eda6ca9",
+    "ms": 0.0,
+    "attributes": {
+      "gen_ai.provider.name": "none (extractive)",
+      "gen_ai.usage.input_tokens": 0,
+      "gen_ai.usage.output_tokens": 0
+    }
+  },
+  {
+    "name": "rag.request",
+    "trace_id": "b386168a4fa43d1db5fc0582da942614",
+    "span_id": "d4d32e802eda6ca9",
+    "parent": null,
+    "ms": 7.7638,
+    "attributes": {
+      "policy.version": "684b8527effd",
+      "cache.hit": false,
+      "api.cost_usd": 0.0
+    }
+  },
+  {
+    "name": "retrieval",
+    "trace_id": "9cce7620d5a6a3e96ee1cf4e40b8577d",
+    "span_id": "ec10cd401e81e449",
+    "parent": "51074dba456fec02",
+    "ms": 4.042,
+    "attributes": {
+      "retrieval.k": 3
+    }
+  },
+  {
+    "name": "extractive.answer",
+    "trace_id": "9cce7620d5a6a3e96ee1cf4e40b8577d",
+    "span_id": "2abc778fc6cc2f57",
+    "parent": "51074dba456fec02",
+    "ms": 0.0,
+    "attributes": {
+      "gen_ai.provider.name": "none (extractive)",
+      "gen_ai.usage.input_tokens": 0,
+      "gen_ai.usage.output_tokens": 0
+    }
+  },
+  {
+    "name": "rag.request",
+    "trace_id": "9cce7620d5a6a3e96ee1cf4e40b8577d",
+    "span_id": "51074dba456fec02",
+    "parent": null,
+    "ms": 4.042,
+    "attributes": {
+      "policy.version": "684b8527effd",
+      "cache.hit": false,
+      "api.cost_usd": 0.0
+    }
+  },
+  {
+    "name": "retrieval",
+    "trace_id": "a6cf5a366661f5fc2f4ab98df31e970a",
+    "span_id": "2548eaed76cd58c4",
+    "parent": "2505f5cc49e74527",
+    "ms": 2.0174,
+    "attributes": {
+      "retrieval.k": 3
+    }
+  },
+  {
+    "name": "extractive.answer",
+    "trace_id": "a6cf5a366661f5fc2f4ab98df31e970a",
+    "span_id": "5d69ad9aedda6df1",
+    "parent": "2505f5cc49e74527",
+    "ms": 0.0,
+    "attributes": {
+      "gen_ai.provider.name": "none (extractive)",
+      "gen_ai.usage.input_tokens": 0,
+      "gen_ai.usage.output_tokens": 0
+    }
+  },
+  {
+    "name": "rag.request",
+    "trace_id": "a6cf5a366661f5fc2f4ab98df31e970a",
+    "span_id": "2505f5cc49e74527",
+    "parent": null,
+    "ms": 2.0174,
+    "attributes": {
+      "policy.version": "684b8527effd",
+      "cache.hit": false,
+      "api.cost_usd": 0.0
+    }
+  },
+  {
+    "name": "retrieval",
+    "trace_id": "e1b820a41364a7a9ce387f36665b064f",
+    "span_id": "f4a2b8afb90acbcf",
+    "parent": "64a6d0df809793e6",
+    "ms": 3.6541,
+    "attributes": {
+      "retrieval.k": 3
+    }
+  },
+  {
+    "name": "extractive.answer",
+    "trace_id": "e1b820a41364a7a9ce387f36665b064f",
+    "span_id": "e358010f07abeecb",
+    "parent": "64a6d0df809793e6",
+    "ms": 0.0,
+    "attributes": {
+      "gen_ai.provider.name": "none (extractive)",
+      "gen_ai.usage.input_tokens": 0,
+      "gen_ai.usage.output_tokens": 0
+    }
+  },
+  {
+    "name": "rag.request",
+    "trace_id": "e1b820a41364a7a9ce387f36665b064f",
+    "span_id": "64a6d0df809793e6",
+    "parent": null,
+    "ms": 3.6541,
+    "attributes": {
+      "policy.version": "684b8527effd",
+      "cache.hit": false,
+      "api.cost_usd": 0.0
+    }
+  },
+  {
+    "name": "retrieval",
+    "trace_id": "94d953accea1986bc4ce940b14e71796",
+    "span_id": "3a9f8f8c37f52e32",
+    "parent": "330cf807643d5684",
+    "ms": 2.0176,
+    "attributes": {
+      "retrieval.k": 3
+    }
+  },
+  {
+    "name": "extractive.answer",
+    "trace_id": "94d953accea1986bc4ce940b14e71796",
+    "span_id": "ced83e72d85f4f5d",
+    "parent": "330cf807643d5684",
+    "ms": 0.513,
+    "attributes": {
+      "gen_ai.provider.name": "none (extractive)",
+      "gen_ai.usage.input_tokens": 0,
+      "gen_ai.usage.output_tokens": 0
+    }
+  },
+  {
+    "name": "rag.request",
+    "trace_id": "94d953accea1986bc4ce940b14e71796",
+    "span_id": "330cf807643d5684",
+    "parent": null,
+    "ms": 4.5459,
+    "attributes": {
+      "policy.version": "684b8527effd",
+      "cache.hit": false,
+      "api.cost_usd": 0.0
+    }
+  }
+]

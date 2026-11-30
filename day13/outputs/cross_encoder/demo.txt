@@ -1,0 +1,10 @@
+Hybrid extractive Q&A:
+Q: How many annual leave days are provided?
+A: Employees receive 18 days of annual leave per calendar year. Annual leave requests must be submitted through the HR portal at least five working days in advance.
+Citation: annual_leave:1 | PASS
+Q: When must suspected phishing emails be reported?
+A: Suspected phishing emails must be reported to the IT security team within one hour. Do not open suspicious attachments.
+Citation: incidents:1 | PASS
+Q: What is the recipe for chocolate cake?
+A: I don't know.
+Citation: none | PASS

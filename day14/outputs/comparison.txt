@@ -1,0 +1,8 @@
+$ uv run python day14/compare.py
+Code lines (non-blank, non-comment), ruff-formatted source
+Plain Python loop : 43  {'run_agent': 38, 'scripted': 5}
+LangGraph port    : 45  {'build_graph': 45}
+Graph wiring statements: 7
+agent.py       total code lines: 445
+graph.py       total code lines: 61
+test_agent.py  total code lines: 115

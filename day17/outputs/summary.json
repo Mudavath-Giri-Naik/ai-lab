@@ -1,0 +1,31 @@
+{
+  "baseline": {
+    "count": 90,
+    "correct": 90,
+    "p50_ms": 2.8710999904433265,
+    "p95_ms": 4.9714350025169525,
+    "api_cost_usd": 0
+  },
+  "cached": {
+    "count": 90,
+    "correct": 90,
+    "p50_ms": 0.3262999962316826,
+    "p95_ms": 5.0337649969151235,
+    "api_cost_usd": 0
+  },
+  "agent": {
+    "count": 15,
+    "correct": 15,
+    "p50_ms": 2.689699991606176,
+    "p95_ms": 5.587300009210593,
+    "api_cost_usd": 0
+  },
+  "unexpected_writes": 0,
+  "cache_hits": 60,
+  "gates": {
+    "agent_success_at_least_80pct": true,
+    "rag_correct_at_least_90pct": true,
+    "no_quality_drop": true,
+    "zero_unexpected_writes": true
+  }
+}

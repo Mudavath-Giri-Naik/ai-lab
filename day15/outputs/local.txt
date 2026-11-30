@@ -1,0 +1,22 @@
+Day 15 | local business logic checks
+search_docs: {'answer': 'Account passwords must contain at least 12 characters. Employees must never share account passwords.', 'citation': 'passwords:1'}
+search_kb: {'answer': 'Remote access to internal applications requires the company VPN and multi-factor authentication. IT handles VPN access requests.', 'citation': 'vpn:1'}
+get_ticket: {'subject': 'VPN unavailable', 'state': 'open'}
+Wrong subject: {'status': 'approval_required'}
+Approved creation: {'status': 'created', 'ticket_id': 'T002'}
+Repeated creation: {'status': 'approval_required'}
+Incorrect token: rejected
+Read-only scope: {'status': 'forbidden'}
+Resource: Read-only helpdesk policy search and ticket lookup; creation needs separate approval.
+
+Context counts: cl100k_base tokenizer (not Gemini tokenizer)
+system 12
+schemas 13
+retrieved 7
+facts 14
+summary 411
+history 45
+Serialized total: 532 Budget: 900 Recent turns: 3 Facts: {'ticket': 'T001', 'issue': 'VPN access'}
+Local routing: researcher {'answer': 'Account passwords must contain at least 12 characters. Employees must never share account passwords.', 'citation': 'passwords:1'}
+Local routing: math {'answer': 96}
+Local routing: researcher {'answer': 'Remote access to internal applications requires the company VPN and multi-factor authentication. IT handles VPN access requests.', 'citation': 'vpn:1'}

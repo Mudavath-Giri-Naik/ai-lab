@@ -202,5 +202,29 @@
       "prompt_tokens": 139,
       "total_tokens": 477
     }
+  },
+  {
+    "id": "J19",
+    "model": "gemini-2.5-flash",
+    "verdict": "fail",
+    "reason": "The answer does not cite exactly the expected passage.",
+    "ms": 3005.2987999806646,
+    "usage": {
+      "completion_tokens": 28,
+      "prompt_tokens": 139,
+      "total_tokens": 515
+    }
+  },
+  {
+    "id": "J10",
+    "model": "gemini-2.5-flash",
+    "verdict": "pass",
+    "reason": "The answer accurately addresses the question using the supplied policy and cites exactly the expected passage.",
+    "ms": 2513.8505999930203,
+    "usage": {
+      "completion_tokens": 35,
+      "prompt_tokens": 147,
+      "total_tokens": 525
+    }
   }
 ]

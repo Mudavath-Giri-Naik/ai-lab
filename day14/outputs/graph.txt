@@ -1,0 +1,6 @@
+$ uv run python day14/graph.py
+{'agent': {'messages': [AIMessage(content='', additional_kwargs={}, response_metadata={}, id='a35fd967-e428-4be5-a94a-a6898162ce8f', tool_calls=[{'name': 'check_ticket', 'args': {'ticket_id': 'T001'}, 'id': 'call1', 'type': 'tool_call'}], invalid_tool_calls=[])]}}
+{'tools': {'messages': [ToolMessage(content='{"status": "ok", "ticket_id": "T001", "state": "open"}', name='check_ticket', id='efe4a6f6-b62a-456e-988e-8f6b8755e4c0', tool_call_id='call1')]}}
+{'agent': {'messages': [AIMessage(content='Ticket lookup completed; see tool result.', additional_kwargs={}, response_metadata={}, id='cac36344-417f-4b5a-a383-761ca5b33856', tool_calls=[], invalid_tool_calls=[])]}}
+LangGraph ToolNode and conditional edge: passed (scripted model fixture)
+exit=0

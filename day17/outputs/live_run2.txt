@@ -1,0 +1,56 @@
+[11/30/26 10:59:52] INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     Processing request of type           server.py:733
+                             ListToolsRequest                                  
+[11/30/26 11:00:05] INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+  + Exception Group Traceback (most recent call last):
+  |   File "E:\ai-lab\day17\live.py", line 106, in <module>
+  |     if __name__=='__main__':main()
+  |                             ^^^^^^
+  |   File "E:\ai-lab\day17\live.py", line 94, in main
+  |     agent_rows=asyncio.run(agent_trials())
+  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  |   File "C:\Users\yourg\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\asyncio\runners.py", line 195, in run
+  |     return runner.run(main)
+  |            ^^^^^^^^^^^^^^^^
+  |   File "C:\Users\yourg\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\asyncio\runners.py", line 118, in run
+  |     return self._loop.run_until_complete(task)
+  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  |   File "C:\Users\yourg\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\asyncio\base_events.py", line 691, in run_until_complete
+  |     return future.result()
+  |            ^^^^^^^^^^^^^^^
+  |   File "E:\ai-lab\day17\live.py", line 68, in agent_trials
+  |     async with stdio_client(StdioServerParameters(command=sys.executable,args=[str(Path(__file__).parent/'mcp_server.py')],env=env)) as (read,write):
+  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  |   File "C:\Users\yourg\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\contextlib.py", line 231, in __aexit__
+  |     await self.gen.athrow(value)
+  |   File "E:\ai-lab\.venv\Lib\site-packages\mcp\client\stdio\__init__.py", line 183, in stdio_client
+  |     anyio.create_task_group() as tg,
+  |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+  |   File "E:\ai-lab\.venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 871, in __aexit__
+  |     raise BaseExceptionGroup(
+  | ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)
+  +-+---------------- 1 ----------------
+    | Exception Group Traceback (most recent call last):
+    |   File "E:\ai-lab\.venv\Lib\site-packages\mcp\client\stdio\__init__.py", line 189, in stdio_client
+    |     yield read_stream, write_stream
+    |   File "E:\ai-lab\day17\live.py", line 69, in agent_trials
+    |     async with ClientSession(read,write) as session:
+    |                ^^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File "E:\ai-lab\.venv\Lib\site-packages\mcp\shared\session.py", line 238, in __aexit__
+    |     return await self._task_group.__aexit__(exc_type, exc_val, exc_tb)
+    |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File "E:\ai-lab\.venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 871, in __aexit__
+    |     raise BaseExceptionGroup(
+    | ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)
+    +-+---------------- 1 ----------------
+      | Traceback (most recent call last):
+      |   File "E:\ai-lab\day17\live.py", line 77, in agent_trials
+      |     reply=call('Return JSON containing action and ticket_id. Only allowed action is check_ticket.',request)
+      |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |   File "E:\ai-lab\day17\live.py", line 26, in call
+      |     if resp.status_code!=200:raise RuntimeError(f'Gemini HTTP {resp.status_code}; check model and quota')
+      |                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      | RuntimeError: Gemini HTTP 503; check model and quota
+      +------------------------------------

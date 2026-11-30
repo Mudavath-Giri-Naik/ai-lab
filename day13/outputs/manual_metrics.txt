@@ -1,0 +1,16 @@
+Precision@5 and recall@5 (five labelled questions)
+Q1: relevant=['annual_leave:1']
+  retrieved=annual_leave:1, sick_leave:1, training:1, attendance:1, onboarding:1
+  P@5=1/5=0.20; R@5=1/1=1.00
+Q2: relevant=['sick_leave:1']
+  retrieved=sick_leave:1, annual_leave:1, attendance:1, onboarding:1, remote_work:1
+  P@5=1/5=0.20; R@5=1/1=1.00
+Q3: relevant=['remote_work:1']
+  retrieved=remote_work:1, backups:1, vpn:1, annual_leave:1, sick_leave:1
+  P@5=1/5=0.20; R@5=1/1=1.00
+Q4: relevant=['travel_expenses:1']
+  retrieved=travel_expenses:1, acceptable_use:1, annual_leave:1, attendance:1, backups:1
+  P@5=1/5=0.20; R@5=1/1=1.00
+Q5: relevant=['onboarding:1']
+  retrieved=onboarding:1, attendance:1, passwords:1, remote_work:1, software:1
+  P@5=1/5=0.20; R@5=1/1=1.00

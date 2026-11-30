@@ -1,0 +1,26 @@
+$ uv add pydantic openai python-dotenv langgraph langchain-core python-docx
+Resolved 232 packages in 3.09s
+   Building ai-lab @ file:///E:/ai-lab
+      Built ai-lab @ file:///E:/ai-lab
+Prepared 15 packages in 3.33s
+Uninstalled 1 package in 7ms
+warning: Failed to hardlink files; falling back to full copy. This may lead to degraded performance.
+         If the cache and target directories are on different filesystems, hardlinking may not be supported.
+         If this is intentional, set `export UV_LINK_MODE=copy` or use `--link-mode=copy` to suppress this warning.
+Installed 15 packages in 1.68s
+ ~ ai-lab==0.1.0 (from file:///E:/ai-lab)
+ + distro==1.9.0
+ + jsonpatch==1.48
+ + langchain-core==1.8.5
+ + langchain-protocol==0.0.22
+ + langgraph==1.2.24
+ + langgraph-checkpoint==4.3.2
+ + langgraph-prebuilt==1.1.3
+ + langgraph-sdk==0.4.14
+ + langsmith==0.16.2
+ + ormsgpack==1.13.1
+ + requests-toolbelt==1.0.0
+ + uuid-utils==0.20.0
+ + xxhash==4.1.0
+ + zstandard==0.25.0
+exit=0

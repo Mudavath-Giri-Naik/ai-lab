@@ -1,9 +1,16 @@
 """Day 13 retrieval evaluation, with optional real sentence-transformers reranker."""
-import argparse, csv, json, math, re, time
-from pathlib import Path
+import argparse
+import csv
+import json
+import math
+import re
+import time
 from collections import Counter
+from pathlib import Path
+
 import numpy as np
 from sklearn.feature_extraction.text import TfidfVectorizer
+
 ROOT=Path(__file__).resolve().parent
 OUT=ROOT/'outputs'
 # Labelled independently of ranking, based on the Day 12 policy text.

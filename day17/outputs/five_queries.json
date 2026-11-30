@@ -1,0 +1,27 @@
+[
+  {
+    "question": "How many annual leave days are provided?",
+    "citation": "annual_leave:1",
+    "answer": "Employees receive 18 days of annual leave per calendar year. Annual leave requests must be submitted through the HR portal at least five working days in advance."
+  },
+  {
+    "question": "How many sick leave days are provided?",
+    "citation": "sick_leave:1",
+    "answer": "Employees receive 10 days of sick leave per calendar year. A medical certificate is required for sick leave lasting more than two consecutive working days."
+  },
+  {
+    "question": "How many days per week is remote work permitted?",
+    "citation": "remote_work:1",
+    "answer": "Remote work is permitted up to two days per week with manager approval. Employees must remain available during agreed working hours."
+  },
+  {
+    "question": "What is the deadline for travel reimbursement claims?",
+    "citation": "travel_expenses:1",
+    "answer": "Travel reimbursement claims must be submitted within 30 calendar days of the trip. Attach itemized receipts and the approved travel request."
+  },
+  {
+    "question": "When must new employees finish onboarding?",
+    "citation": "onboarding:1",
+    "answer": "New employees must finish onboarding within 10 working days of joining. HR provides the onboarding checklist."
+  }
+]

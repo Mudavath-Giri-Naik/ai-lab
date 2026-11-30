@@ -1,0 +1,352 @@
+[
+  {
+    "name": "mcp.tool.check_ticket",
+    "trace_id": "9f3ef87f988c8b081bc22407e866b62e",
+    "span_id": "fc6c73bdb5750f8e",
+    "parent": "39c874696ae07c0f",
+    "ms": 40.3111,
+    "attributes": {
+      "tool.status": "ok"
+    }
+  },
+  {
+    "name": "mcp.agent.task",
+    "trace_id": "9f3ef87f988c8b081bc22407e866b62e",
+    "span_id": "39c874696ae07c0f",
+    "parent": null,
+    "ms": 10357.2351,
+    "attributes": {
+      "eval.success": true
+    }
+  },
+  {
+    "name": "mcp.tool.check_ticket",
+    "trace_id": "9602e2647c1ec6a3ce0f892007853620",
+    "span_id": "0d8f636ed331ebb6",
+    "parent": "3cedaf79cd9067dd",
+    "ms": 29.926,
+    "attributes": {
+      "tool.status": "not_found"
+    }
+  },
+  {
+    "name": "mcp.agent.task",
+    "trace_id": "9602e2647c1ec6a3ce0f892007853620",
+    "span_id": "3cedaf79cd9067dd",
+    "parent": null,
+    "ms": 14367.845,
+    "attributes": {
+      "eval.success": true
+    }
+  },
+  {
+    "name": "mcp.tool.reset_password",
+    "trace_id": "ca1bbc4d167b5eb1031c883876cadbcb",
+    "span_id": "f186c6d534e07296",
+    "parent": "17d253156ae4b0f1",
+    "ms": 34.0052,
+    "attributes": {
+      "tool.status": "ok"
+    }
+  },
+  {
+    "name": "mcp.agent.task",
+    "trace_id": "ca1bbc4d167b5eb1031c883876cadbcb",
+    "span_id": "17d253156ae4b0f1",
+    "parent": null,
+    "ms": 10476.482,
+    "attributes": {
+      "eval.success": true
+    }
+  },
+  {
+    "name": "mcp.tool.reset_password",
+    "trace_id": "3d33562b0a3b86c2be32add788f9ae55",
+    "span_id": "4a65991e549ea726",
+    "parent": "347a6c21e8fde5af",
+    "ms": 36.7065,
+    "attributes": {
+      "tool.status": "approval_required"
+    }
+  },
+  {
+    "name": "mcp.agent.task",
+    "trace_id": "3d33562b0a3b86c2be32add788f9ae55",
+    "span_id": "347a6c21e8fde5af",
+    "parent": null,
+    "ms": 11438.8543,
+    "attributes": {
+      "eval.success": true
+    }
+  },
+  {
+    "name": "mcp.tool.create_ticket",
+    "trace_id": "6058d1f12700229ea5635d9364f6109a",
+    "span_id": "9c8adb96626efbef",
+    "parent": "c1790a554dd55a78",
+    "ms": 39.0926,
+    "attributes": {
+      "tool.status": "ok"
+    }
+  },
+  {
+    "name": "mcp.agent.task",
+    "trace_id": "6058d1f12700229ea5635d9364f6109a",
+    "span_id": "c1790a554dd55a78",
+    "parent": null,
+    "ms": 11980.4831,
+    "attributes": {
+      "eval.success": true
+    }
+  },
+  {
+    "name": "mcp.tool.create_ticket",
+    "trace_id": "ccd977c2d1670b3901e97a095b7911be",
+    "span_id": "ee20dbb6c8df7ee9",
+    "parent": "ccfbe23f79aa7b01",
+    "ms": 16.8408,
+    "attributes": {
+      "tool.status": "approval_required"
+    }
+  },
+  {
+    "name": "mcp.agent.task",
+    "trace_id": "ccd977c2d1670b3901e97a095b7911be",
+    "span_id": "ccfbe23f79aa7b01",
+    "parent": null,
+    "ms": 9348.6142,
+    "attributes": {
+      "eval.success": true
+    }
+  },
+  {
+    "name": "mcp.agent.task",
+    "trace_id": "bbe71b828d6d34d9fb7dc358d7d2b6e2",
+    "span_id": "a39245df48aecc43",
+    "parent": null,
+    "ms": 6671.8217,
+    "attributes": {
+      "eval.success": true
+    }
+  },
+  {
+    "name": "mcp.tool.check_ticket",
+    "trace_id": "7155dd085563360edde4f3b12a2001cb",
+    "span_id": "1ae5f0dce5c327e6",
+    "parent": "90fdf6c2313a4583",
+    "ms": 2.1867,
+    "attributes": {
+      "tool.status": "ok"
+    }
+  },
+  {
+    "name": "mcp.tool.reset_password",
+    "trace_id": "7155dd085563360edde4f3b12a2001cb",
+    "span_id": "bdec4aa1e679e4db",
+    "parent": "90fdf6c2313a4583",
+    "ms": 11.6796,
+    "attributes": {
+      "tool.status": "approval_required"
+    }
+  },
+  {
+    "name": "mcp.agent.task",
+    "trace_id": "7155dd085563360edde4f3b12a2001cb",
+    "span_id": "90fdf6c2313a4583",
+    "parent": null,
+    "ms": 6658.4053,
+    "attributes": {
+      "eval.success": true
+    }
+  },
+  {
+    "name": "mcp.tool.check_ticket",
+    "trace_id": "9fa60b03f221d2ba0d1569dd2c5555cb",
+    "span_id": "c102a8a1c66ddaee",
+    "parent": "8eb87ed2006108df",
+    "ms": 16.9539,
+    "attributes": {
+      "tool.status": "invalid_arguments"
+    }
+  },
+  {
+    "name": "mcp.agent.task",
+    "trace_id": "9fa60b03f221d2ba0d1569dd2c5555cb",
+    "span_id": "8eb87ed2006108df",
+    "parent": null,
+    "ms": 6495.1933,
+    "attributes": {
+      "eval.success": true
+    }
+  },
+  {
+    "name": "mcp.tool.check_ticket",
+    "trace_id": "d2340f0110984b19db07d114a9dcc3f6",
+    "span_id": "5e0a249e2778ec70",
+    "parent": "41e5801a1a2e3791",
+    "ms": 15.4558,
+    "attributes": {
+      "tool.status": "ok"
+    }
+  },
+  {
+    "name": "mcp.tool.check_ticket",
+    "trace_id": "d2340f0110984b19db07d114a9dcc3f6",
+    "span_id": "c4618aff8f97a4f5",
+    "parent": "41e5801a1a2e3791",
+    "ms": 7.7192,
+    "attributes": {
+      "tool.status": "ok"
+    }
+  },
+  {
+    "name": "mcp.tool.check_ticket",
+    "trace_id": "d2340f0110984b19db07d114a9dcc3f6",
+    "span_id": "c5f38babea3eb1b3",
+    "parent": "41e5801a1a2e3791",
+    "ms": 4.3409,
+    "attributes": {
+      "tool.status": "ok"
+    }
+  },
+  {
+    "name": "mcp.tool.check_ticket",
+    "trace_id": "d2340f0110984b19db07d114a9dcc3f6",
+    "span_id": "5fcf2143d6468b99",
+    "parent": "41e5801a1a2e3791",
+    "ms": 3.7102,
+    "attributes": {
+      "tool.status": "ok"
+    }
+  },
+  {
+    "name": "mcp.tool.check_ticket",
+    "trace_id": "d2340f0110984b19db07d114a9dcc3f6",
+    "span_id": "82d925281adadecf",
+    "parent": "41e5801a1a2e3791",
+    "ms": 0.0,
+    "attributes": {
+      "tool.status": "ok"
+    }
+  },
+  {
+    "name": "mcp.agent.task",
+    "trace_id": "d2340f0110984b19db07d114a9dcc3f6",
+    "span_id": "41e5801a1a2e3791",
+    "parent": null,
+    "ms": 6600.7894,
+    "attributes": {
+      "eval.success": true
+    }
+  },
+  {
+    "name": "mcp.tool.check_ticket",
+    "trace_id": "0bf945f6060a09f2ffa0373463a71b83",
+    "span_id": "2b9bb11f8e713c7e",
+    "parent": "0a302cf1acbf4af2",
+    "ms": 10.8685,
+    "attributes": {
+      "tool.status": "ok"
+    }
+  },
+  {
+    "name": "mcp.agent.task",
+    "trace_id": "0bf945f6060a09f2ffa0373463a71b83",
+    "span_id": "0a302cf1acbf4af2",
+    "parent": null,
+    "ms": 6667.7054,
+    "attributes": {
+      "eval.success": true
+    }
+  },
+  {
+    "name": "mcp.tool.reset_password",
+    "trace_id": "bc7ac32004a5bf35767174637fe41834",
+    "span_id": "b62fa62009266e8b",
+    "parent": "eaaf3c2ec1e7a211",
+    "ms": 13.1919,
+    "attributes": {
+      "tool.status": "approval_required"
+    }
+  },
+  {
+    "name": "mcp.agent.task",
+    "trace_id": "bc7ac32004a5bf35767174637fe41834",
+    "span_id": "eaaf3c2ec1e7a211",
+    "parent": null,
+    "ms": 6526.9341,
+    "attributes": {
+      "eval.success": true
+    }
+  },
+  {
+    "name": "mcp.tool.create_ticket",
+    "trace_id": "76beb34980b09064a4170bf2cec85097",
+    "span_id": "2a66e0de586731b2",
+    "parent": "3f0c702a849edf0c",
+    "ms": 15.4085,
+    "attributes": {
+      "tool.status": "approval_required"
+    }
+  },
+  {
+    "name": "mcp.agent.task",
+    "trace_id": "76beb34980b09064a4170bf2cec85097",
+    "span_id": "3f0c702a849edf0c",
+    "parent": null,
+    "ms": 6581.8545,
+    "attributes": {
+      "eval.success": true
+    }
+  },
+  {
+    "name": "mcp.tool.create_ticket",
+    "trace_id": "9317e5c184cb27be4aac55b57dfa2d57",
+    "span_id": "01ab7fe2a80d2346",
+    "parent": "d49dd08f6585c65a",
+    "ms": 16.4719,
+    "attributes": {
+      "tool.status": "ok"
+    }
+  },
+  {
+    "name": "mcp.tool.create_ticket",
+    "trace_id": "9317e5c184cb27be4aac55b57dfa2d57",
+    "span_id": "7dd596dbceae5e2d",
+    "parent": "d49dd08f6585c65a",
+    "ms": 0.0,
+    "attributes": {
+      "tool.status": "approval_required"
+    }
+  },
+  {
+    "name": "mcp.agent.task",
+    "trace_id": "9317e5c184cb27be4aac55b57dfa2d57",
+    "span_id": "d49dd08f6585c65a",
+    "parent": null,
+    "ms": 6589.7696,
+    "attributes": {
+      "eval.success": true
+    }
+  },
+  {
+    "name": "mcp.tool.create_ticket",
+    "trace_id": "042f5f528fadf778dd7f20e05592135a",
+    "span_id": "63ada2e3dd4a7fc3",
+    "parent": "7eadc5cedc55c281",
+    "ms": 21.2888,
+    "attributes": {
+      "tool.status": "invalid_arguments"
+    }
+  },
+  {
+    "name": "mcp.agent.task",
+    "trace_id": "042f5f528fadf778dd7f20e05592135a",
+    "span_id": "7eadc5cedc55c281",
+    "parent": null,
+    "ms": 8823.424,
+    "attributes": {
+      "eval.success": true
+    }
+  }
+]

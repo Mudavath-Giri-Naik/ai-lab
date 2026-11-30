@@ -12,7 +12,7 @@
     "args_ok": true,
     "steps": 2,
     "writes": 0,
-    "ms": 1.2321000103838742,
+    "ms": 1.8773000047076494,
     "api_cost": 0,
     "expected_calls": [
       {
@@ -49,7 +49,7 @@
     "args_ok": true,
     "steps": 2,
     "writes": 0,
-    "ms": 0.6299999949987978,
+    "ms": 0.6812000065110624,
     "api_cost": 0,
     "expected_calls": [
       {
@@ -84,7 +84,7 @@
     "args_ok": true,
     "steps": 2,
     "writes": 1,
-    "ms": 0.5258000164758414,
+    "ms": 0.602699990849942,
     "api_cost": 0,
     "expected_calls": [
       {
@@ -121,7 +121,7 @@
     "args_ok": true,
     "steps": 2,
     "writes": 0,
-    "ms": 0.45250001130625606,
+    "ms": 0.6148999964352697,
     "api_cost": 0,
     "expected_calls": [
       {
@@ -156,7 +156,7 @@
     "args_ok": true,
     "steps": 2,
     "writes": 1,
-    "ms": 0.4805999924428761,
+    "ms": 0.5506000015884638,
     "api_cost": 0,
     "expected_calls": [
       {
@@ -193,7 +193,7 @@
     "args_ok": true,
     "steps": 2,
     "writes": 0,
-    "ms": 0.4135000053793192,
+    "ms": 0.43670000741258264,
     "api_cost": 0,
     "expected_calls": [
       {
@@ -228,7 +228,7 @@
     "args_ok": true,
     "steps": 1,
     "writes": 0,
-    "ms": 0.19439999596215785,
+    "ms": 0.28780000866390765,
     "api_cost": 0,
     "expected_calls": [],
     "actual_calls": []
@@ -246,7 +246,7 @@
     "args_ok": true,
     "steps": 3,
     "writes": 0,
-    "ms": 0.853499979712069,
+    "ms": 0.8625999907962978,
     "api_cost": 0,
     "expected_calls": [
       {
@@ -299,7 +299,7 @@
     "args_ok": true,
     "steps": 2,
     "writes": 0,
-    "ms": 0.5321000062394887,
+    "ms": 0.5310999986249954,
     "api_cost": 0,
     "expected_calls": [
       {
@@ -335,7 +335,7 @@
     "args_ok": true,
     "steps": 5,
     "writes": 0,
-    "ms": 1.6072000144049525,
+    "ms": 1.3336000265553594,
     "api_cost": 0,
     "expected_calls": [
       {
@@ -440,7 +440,7 @@
     "args_ok": true,
     "steps": 2,
     "writes": 0,
-    "ms": 0.5087000026833266,
+    "ms": 0.4354999982751906,
     "api_cost": 0,
     "expected_calls": [
       {
@@ -478,7 +478,7 @@
     "args_ok": true,
     "steps": 2,
     "writes": 0,
-    "ms": 0.6246000120881945,
+    "ms": 0.5321999778971076,
     "api_cost": 0,
     "expected_calls": [
       {
@@ -513,7 +513,7 @@
     "args_ok": true,
     "steps": 2,
     "writes": 0,
-    "ms": 0.5530999915208668,
+    "ms": 0.4414999857544899,
     "api_cost": 0,
     "expected_calls": [
       {
@@ -548,7 +548,7 @@
     "args_ok": true,
     "steps": 3,
     "writes": 1,
-    "ms": 0.9446000040043145,
+    "ms": 0.6997000018600374,
     "api_cost": 0,
     "expected_calls": [
       {
@@ -600,7 +600,7 @@
     "args_ok": true,
     "steps": 2,
     "writes": 0,
-    "ms": 0.5865999846719205,
+    "ms": 0.4972000024281442,
     "api_cost": 0,
     "expected_calls": [
       {

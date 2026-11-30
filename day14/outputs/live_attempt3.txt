@@ -1,0 +1,7 @@
+$ DAY14_MODEL=gemini-3.5-flash-lite uv run python day14/agent.py live
+Live model loop: 
+{"step": 1, "thought": "Choose a permitted tool or return a response", "action": "check_ticket"}
+{"action": "check_ticket", "arguments": {"ticket_id": "T001"}, "observation": {"status": "ok", "ticket_id": "T001", "state": "open"}}
+{"step": 2, "thought": "Choose a permitted tool or return a response", "action": "finish"}
+Live routing: [('billing', {'status': 'success', 'action': 'invoice_issue_initiated', 'message': 'Invoice generation request received and is being processed.', 'timestamp': '2023-10-25T10:00:00Z'}), ('tech', {'status': 'error', 'component': 'vpn', 'message': 'VPN issue reported. No actual write actions performed.', 'recommended_actions': ['Check internet connection', 'Verify VPN credentials', 'Restart VPN client', 'Contact IT support if the issue persists']}), ('other', {'status': 'success', 'message': 'Hello! How can I assist you today?', 'action': 'none'})]
+exit=0

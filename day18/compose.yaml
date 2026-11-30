@@ -1,0 +1,11 @@
+services:
+  assistant:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      DAY18_API_TOKEN: ${DAY18_API_TOKEN:?Set DAY18_API_TOKEN}
+      DAY18_PROVIDER: ${DAY18_PROVIDER:-local}
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      DAY18_PRIMARY_MODEL: ${DAY18_PRIMARY_MODEL:-gemini-2.5-flash}
+      DAY18_FALLBACK_MODEL: ${DAY18_FALLBACK_MODEL:-gemini-2.5-flash-lite}

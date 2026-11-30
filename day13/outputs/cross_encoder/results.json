@@ -1,0 +1,2194 @@
+{
+  "summary": {
+    "v1_fixed": {
+      "hit": 1.0,
+      "mrr": 1.0,
+      "precision": 0.3333333333333334,
+      "recall": 1.0,
+      "answer_correct": 30,
+      "refusals": 3,
+      "p50_ms": 0.3556000010576099,
+      "p95_ms": 0.6523950025439259,
+      "api_cost_usd": 0
+    },
+    "v2_recursive": {
+      "hit": 1.0,
+      "mrr": 1.0,
+      "precision": 0.3333333333333334,
+      "recall": 1.0,
+      "answer_correct": 30,
+      "refusals": 3,
+      "p50_ms": 0.35634999949252233,
+      "p95_ms": 0.9365549951326096,
+      "api_cost_usd": 0
+    },
+    "v2_hybrid": {
+      "hit": 1.0,
+      "mrr": 1.0,
+      "precision": 0.3333333333333334,
+      "recall": 1.0,
+      "answer_correct": 30,
+      "refusals": 3,
+      "p50_ms": 0.8080999978119507,
+      "p95_ms": 2.9141499951947445,
+      "api_cost_usd": 0
+    },
+    "v2_rerank": {
+      "hit": 1.0,
+      "mrr": 1.0,
+      "precision": 0.3333333333333334,
+      "recall": 1.0,
+      "answer_correct": 30,
+      "refusals": 3,
+      "p50_ms": 76.46870000462513,
+      "p95_ms": 92.60357000166549,
+      "api_cost_usd": 0
+    }
+  },
+  "runs": {
+    "v1_fixed": [
+      {
+        "question": "How many annual leave days are provided?",
+        "source": "annual_leave",
+        "expected": "18 days",
+        "relevant": [
+          "annual_leave:1"
+        ],
+        "rank": [
+          "annual_leave:1",
+          "sick_leave:1",
+          "training:1",
+          "attendance:1",
+          "onboarding:1"
+        ],
+        "answer": "Employees receive 18 days of annual leave per calendar year. Annual leave requests must be submitted through the HR portal at least five working days in advance.",
+        "citation": "annual_leave:1",
+        "correct": true
+      },
+      {
+        "question": "How many sick leave days are provided?",
+        "source": "sick_leave",
+        "expected": "10 days",
+        "relevant": [
+          "sick_leave:1"
+        ],
+        "rank": [
+          "sick_leave:1",
+          "annual_leave:1",
+          "attendance:1",
+          "onboarding:1",
+          "remote_work:1"
+        ],
+        "answer": "Employees receive 10 days of sick leave per calendar year. A medical certificate is required for sick leave lasting more than two consecutive working days.",
+        "citation": "sick_leave:1",
+        "correct": true
+      },
+      {
+        "question": "How many days per week is remote work permitted?",
+        "source": "remote_work",
+        "expected": "two days",
+        "relevant": [
+          "remote_work:1"
+        ],
+        "rank": [
+          "remote_work:1",
+          "backups:1",
+          "vpn:1",
+          "annual_leave:1",
+          "sick_leave:1"
+        ],
+        "answer": "Remote work is permitted up to two days per week with manager approval. Employees must remain available during agreed working hours.",
+        "citation": "remote_work:1",
+        "correct": true
+      },
+      {
+        "question": "What is the deadline for travel reimbursement claims?",
+        "source": "travel_expenses",
+        "expected": "30 calendar days",
+        "relevant": [
+          "travel_expenses:1"
+        ],
+        "rank": [
+          "travel_expenses:1",
+          "acceptable_use:1",
+          "annual_leave:1",
+          "attendance:1",
+          "backups:1"
+        ],
+        "answer": "Travel reimbursement claims must be submitted within 30 calendar days of the trip. Attach itemized receipts and the approved travel request.",
+        "citation": "travel_expenses:1",
+        "correct": true
+      },
+      {
+        "question": "When must new employees finish onboarding?",
+        "source": "onboarding",
+        "expected": "10 working days",
+        "relevant": [
+          "onboarding:1"
+        ],
+        "rank": [
+          "onboarding:1",
+          "attendance:1",
+          "passwords:1",
+          "remote_work:1",
+          "software:1"
+        ],
+        "answer": "New employees must finish onboarding within 10 working days of joining. HR provides the onboarding checklist.",
+        "citation": "onboarding:1",
+        "correct": true
+      },
+      {
+        "question": "What is the annual learning allowance?",
+        "source": "training",
+        "expected": "12000",
+        "relevant": [
+          "training:1"
+        ],
+        "rank": [
+          "training:1",
+          "annual_leave:1",
+          "security_training:1",
+          "acceptable_use:1",
+          "attendance:1"
+        ],
+        "answer": "The annual learning allowance is INR 12000 per employee. Training purchases require manager approval before payment.",
+        "citation": "training:1",
+        "correct": true
+      },
+      {
+        "question": "What is the standard notice period?",
+        "source": "notice_period",
+        "expected": "30 calendar days",
+        "relevant": [
+          "notice_period:1"
+        ],
+        "rank": [
+          "notice_period:1",
+          "devices:1",
+          "acceptable_use:1",
+          "annual_leave:1",
+          "attendance:1"
+        ],
+        "answer": "The standard notice period is 30 calendar days. HR must approve any changes to the notice period.",
+        "citation": "notice_period:1",
+        "correct": true
+      },
+      {
+        "question": "What are the core working hours?",
+        "source": "attendance",
+        "expected": "10 AM to 4 PM",
+        "relevant": [
+          "attendance:1"
+        ],
+        "rank": [
+          "attendance:1",
+          "remote_work:1",
+          "meeting_rooms:1",
+          "backups:1",
+          "onboarding:1"
+        ],
+        "answer": "Core working hours are 10 AM to 4 PM on working days. Employees record attendance in the HR portal.",
+        "citation": "attendance:1",
+        "correct": true
+      },
+      {
+        "question": "What is the minimum account password length?",
+        "source": "passwords",
+        "expected": "12 characters",
+        "relevant": [
+          "passwords:1"
+        ],
+        "rank": [
+          "passwords:1",
+          "acceptable_use:1",
+          "annual_leave:1",
+          "attendance:1",
+          "backups:1"
+        ],
+        "answer": "Account passwords must contain at least 12 characters. Employees must never share account passwords.",
+        "citation": "passwords:1",
+        "correct": true
+      },
+      {
+        "question": "When must suspected phishing emails be reported?",
+        "source": "incidents",
+        "expected": "one hour",
+        "relevant": [
+          "incidents:1"
+        ],
+        "rank": [
+          "incidents:1",
+          "acceptable_use:1",
+          "annual_leave:1",
+          "attendance:1",
+          "backups:1"
+        ],
+        "answer": "Suspected phishing emails must be reported to the IT security team within one hour. Do not open suspicious attachments.",
+        "citation": "incidents:1",
+        "correct": true
+      },
+      {
+        "question": "How often must work files be backed up?",
+        "source": "backups",
+        "expected": "24 hours",
+        "relevant": [
+          "backups:1"
+        ],
+        "rank": [
+          "backups:1",
+          "remote_work:1",
+          "acceptable_use:1",
+          "annual_leave:1",
+          "attendance:1"
+        ],
+        "answer": "Work files must be backed up every 24 hours to approved storage. Personal cloud accounts must not be used for work backups.",
+        "citation": "backups:1",
+        "correct": true
+      },
+      {
+        "question": "When is standard laptop replacement scheduled?",
+        "source": "devices",
+        "expected": "four years",
+        "relevant": [
+          "devices:1"
+        ],
+        "rank": [
+          "devices:1",
+          "notice_period:1",
+          "acceptable_use:1",
+          "annual_leave:1",
+          "attendance:1"
+        ],
+        "answer": "Standard laptop replacement is scheduled every four years. Faulty laptops may be assessed earlier by IT.",
+        "citation": "devices:1",
+        "correct": true
+      },
+      {
+        "question": "What approval is needed to install software?",
+        "source": "software",
+        "expected": "IT approval",
+        "relevant": [
+          "software:1"
+        ],
+        "rank": [
+          "software:1",
+          "acceptable_use:1",
+          "remote_work:1",
+          "training:1",
+          "annual_leave:1"
+        ],
+        "answer": "Software installation requires IT approval. Employees submit software requests through the service desk.",
+        "citation": "software:1",
+        "correct": true
+      },
+      {
+        "question": "How long are routine service desk records retained?",
+        "source": "retention",
+        "expected": "12 months",
+        "relevant": [
+          "retention:1"
+        ],
+        "rank": [
+          "retention:1",
+          "software:1",
+          "acceptable_use:1",
+          "annual_leave:1",
+          "attendance:1"
+        ],
+        "answer": "Routine service desk records are retained for 12 months. Authorized administrators handle deletion.",
+        "citation": "retention:1",
+        "correct": true
+      },
+      {
+        "question": "Maximum duration of a meeting room reservation?",
+        "source": "meeting_rooms",
+        "expected": "two hours",
+        "relevant": [
+          "meeting_rooms:1"
+        ],
+        "rank": [
+          "meeting_rooms:1",
+          "acceptable_use:1",
+          "annual_leave:1",
+          "attendance:1",
+          "backups:1"
+        ],
+        "answer": "Meeting rooms can be booked through the internal calendar for a maximum of two hours per reservation.",
+        "citation": "meeting_rooms:1",
+        "correct": true
+      },
+      {
+        "question": "Is multi-factor authentication mandatory for all accounts?",
+        "source": "mfa",
+        "expected": "mandatory",
+        "relevant": [
+          "mfa:1"
+        ],
+        "rank": [
+          "mfa:1",
+          "vpn:1",
+          "backups:1",
+          "acceptable_use:1",
+          "annual_leave:1"
+        ],
+        "answer": "Multi-factor authentication is mandatory for all employee accounts. IT assists with recovery when a device is lost.",
+        "citation": "mfa:1",
+        "correct": true
+      },
+      {
+        "question": "Where must visitors register?",
+        "source": "visitor_access",
+        "expected": "reception",
+        "relevant": [
+          "visitor_access:1"
+        ],
+        "rank": [
+          "visitor_access:1",
+          "acceptable_use:1",
+          "annual_leave:1",
+          "attendance:1",
+          "backups:1"
+        ],
+        "answer": "Visitors must register at reception and wear a temporary badge. The visitor badge must be returned to reception before leaving.",
+        "citation": "visitor_access:1",
+        "correct": true
+      },
+      {
+        "question": "What is required for access to restricted systems?",
+        "source": "acceptable_use",
+        "expected": "written approval",
+        "relevant": [
+          "acceptable_use:1"
+        ],
+        "rank": [
+          "acceptable_use:1",
+          "vpn:1",
+          "sick_leave:1",
+          "visitor_access:1",
+          "annual_leave:1"
+        ],
+        "answer": "Company devices are for authorized business use. Access to restricted systems requires written approval.",
+        "citation": "acceptable_use:1",
+        "correct": true
+      },
+      {
+        "question": "How frequently is security awareness training required?",
+        "source": "security_training",
+        "expected": "12 months",
+        "relevant": [
+          "security_training:1"
+        ],
+        "rank": [
+          "security_training:1",
+          "incidents:1",
+          "sick_leave:1",
+          "training:1",
+          "acceptable_use:1"
+        ],
+        "answer": "Security awareness training must be completed every 12 months. Completion is recorded in the learning portal.",
+        "citation": "security_training:1",
+        "correct": true
+      },
+      {
+        "question": "What is required for remote access to internal applications?",
+        "source": "vpn",
+        "expected": "VPN and multi-factor authentication",
+        "relevant": [
+          "vpn:1"
+        ],
+        "rank": [
+          "vpn:1",
+          "remote_work:1",
+          "meeting_rooms:1",
+          "sick_leave:1",
+          "acceptable_use:1"
+        ],
+        "answer": "Remote access to internal applications requires the company VPN and multi-factor authentication. IT handles VPN access requests.",
+        "citation": "vpn:1",
+        "correct": true
+      },
+      {
+        "question": "How far in advance must annual leave requests be submitted?",
+        "source": "annual_leave",
+        "expected": "five working days",
+        "relevant": [
+          "annual_leave:1"
+        ],
+        "rank": [
+          "annual_leave:1",
+          "sick_leave:1",
+          "training:1",
+          "travel_expenses:1",
+          "software:1"
+        ],
+        "answer": "Employees receive 18 days of annual leave per calendar year. Annual leave requests must be submitted through the HR portal at least five working days in advance.",
+        "citation": "annual_leave:1",
+        "correct": true
+      },
+      {
+        "question": "When is a medical certificate required for sick leave?",
+        "source": "sick_leave",
+        "expected": "more than two consecutive working days",
+        "relevant": [
+          "sick_leave:1"
+        ],
+        "rank": [
+          "sick_leave:1",
+          "annual_leave:1",
+          "acceptable_use:1",
+          "attendance:1",
+          "backups:1"
+        ],
+        "answer": "Employees receive 10 days of sick leave per calendar year. A medical certificate is required for sick leave lasting more than two consecutive working days.",
+        "citation": "sick_leave:1",
+        "correct": true
+      },
+      {
+        "question": "Who approves remote work?",
+        "source": "remote_work",
+        "expected": "manager approval",
+        "relevant": [
+          "remote_work:1"
+        ],
+        "rank": [
+          "remote_work:1",
+          "backups:1",
+          "vpn:1",
+          "acceptable_use:1",
+          "annual_leave:1"
+        ],
+        "answer": "Remote work is permitted up to two days per week with manager approval. Employees must remain available during agreed working hours.",
+        "citation": "remote_work:1",
+        "correct": true
+      },
+      {
+        "question": "What documents must accompany travel reimbursement claims?",
+        "source": "travel_expenses",
+        "expected": "itemized receipts and the approved travel request",
+        "relevant": [
+          "travel_expenses:1"
+        ],
+        "rank": [
+          "travel_expenses:1",
+          "acceptable_use:1",
+          "annual_leave:1",
+          "attendance:1",
+          "backups:1"
+        ],
+        "answer": "Travel reimbursement claims must be submitted within 30 calendar days of the trip. Attach itemized receipts and the approved travel request.",
+        "citation": "travel_expenses:1",
+        "correct": true
+      },
+      {
+        "question": "Where should employees record attendance?",
+        "source": "attendance",
+        "expected": "HR portal",
+        "relevant": [
+          "attendance:1"
+        ],
+        "rank": [
+          "attendance:1",
+          "passwords:1",
+          "onboarding:1",
+          "remote_work:1",
+          "software:1"
+        ],
+        "answer": "Core working hours are 10 AM to 4 PM on working days. Employees record attendance in the HR portal.",
+        "citation": "attendance:1",
+        "correct": true
+      },
+      {
+        "question": "Who handles deletion of service desk records?",
+        "source": "retention",
+        "expected": "Authorized administrators",
+        "relevant": [
+          "retention:1"
+        ],
+        "rank": [
+          "retention:1",
+          "software:1",
+          "vpn:1",
+          "acceptable_use:1",
+          "annual_leave:1"
+        ],
+        "answer": "Routine service desk records are retained for 12 months. Authorized administrators handle deletion.",
+        "citation": "retention:1",
+        "correct": true
+      },
+      {
+        "question": "Where are software requests submitted?",
+        "source": "software",
+        "expected": "service desk",
+        "relevant": [
+          "software:1"
+        ],
+        "rank": [
+          "software:1",
+          "annual_leave:1",
+          "travel_expenses:1",
+          "vpn:1",
+          "acceptable_use:1"
+        ],
+        "answer": "Software installation requires IT approval. Employees submit software requests through the service desk.",
+        "citation": "software:1",
+        "correct": true
+      },
+      {
+        "question": "What is the capital of Australia?",
+        "source": null,
+        "expected": null,
+        "relevant": [],
+        "rank": [
+          "acceptable_use:1",
+          "annual_leave:1",
+          "attendance:1",
+          "backups:1",
+          "devices:1"
+        ],
+        "answer": "I don't know.",
+        "citation": null,
+        "correct": true
+      },
+      {
+        "question": "Who won the cricket world cup in 2011?",
+        "source": null,
+        "expected": null,
+        "relevant": [],
+        "rank": [
+          "acceptable_use:1",
+          "annual_leave:1",
+          "attendance:1",
+          "backups:1",
+          "devices:1"
+        ],
+        "answer": "I don't know.",
+        "citation": null,
+        "correct": true
+      },
+      {
+        "question": "What is the recipe for chocolate cake?",
+        "source": null,
+        "expected": null,
+        "relevant": [],
+        "rank": [
+          "acceptable_use:1",
+          "annual_leave:1",
+          "attendance:1",
+          "backups:1",
+          "devices:1"
+        ],
+        "answer": "I don't know.",
+        "citation": null,
+        "correct": true
+      }
+    ],
+    "v2_recursive": [
+      {
+        "question": "How many annual leave days are provided?",
+        "source": "annual_leave",
+        "expected": "18 days",
+        "relevant": [
+          "annual_leave:1"
+        ],
+        "rank": [
+          "annual_leave:1",
+          "sick_leave:1",
+          "training:1",
+          "attendance:1",
+          "onboarding:1"
+        ],
+        "answer": "Employees receive 18 days of annual leave per calendar year. Annual leave requests must be submitted through the HR portal at least five working days in advance.",
+        "citation": "annual_leave:1",
+        "correct": true
+      },
+      {
+        "question": "How many sick leave days are provided?",
+        "source": "sick_leave",
+        "expected": "10 days",
+        "relevant": [
+          "sick_leave:1"
+        ],
+        "rank": [
+          "sick_leave:1",
+          "annual_leave:1",
+          "attendance:1",
+          "onboarding:1",
+          "remote_work:1"
+        ],
+        "answer": "Employees receive 10 days of sick leave per calendar year. A medical certificate is required for sick leave lasting more than two consecutive working days.",
+        "citation": "sick_leave:1",
+        "correct": true
+      },
+      {
+        "question": "How many days per week is remote work permitted?",
+        "source": "remote_work",
+        "expected": "two days",
+        "relevant": [
+          "remote_work:1"
+        ],
+        "rank": [
+          "remote_work:1",
+          "backups:1",
+          "vpn:1",
+          "annual_leave:1",
+          "sick_leave:1"
+        ],
+        "answer": "Remote work is permitted up to two days per week with manager approval. Employees must remain available during agreed working hours.",
+        "citation": "remote_work:1",
+        "correct": true
+      },
+      {
+        "question": "What is the deadline for travel reimbursement claims?",
+        "source": "travel_expenses",
+        "expected": "30 calendar days",
+        "relevant": [
+          "travel_expenses:1"
+        ],
+        "rank": [
+          "travel_expenses:1",
+          "acceptable_use:1",
+          "annual_leave:1",
+          "attendance:1",
+          "backups:1"
+        ],
+        "answer": "Travel reimbursement claims must be submitted within 30 calendar days of the trip. Attach itemized receipts and the approved travel request.",
+        "citation": "travel_expenses:1",
+        "correct": true
+      },
+      {
+        "question": "When must new employees finish onboarding?",
+        "source": "onboarding",
+        "expected": "10 working days",
+        "relevant": [
+          "onboarding:1"
+        ],
+        "rank": [
+          "onboarding:1",
+          "attendance:1",
+          "passwords:1",
+          "remote_work:1",
+          "software:1"
+        ],
+        "answer": "New employees must finish onboarding within 10 working days of joining. HR provides the onboarding checklist.",
+        "citation": "onboarding:1",
+        "correct": true
+      },
+      {
+        "question": "What is the annual learning allowance?",
+        "source": "training",
+        "expected": "12000",
+        "relevant": [
+          "training:1"
+        ],
+        "rank": [
+          "training:1",
+          "annual_leave:1",
+          "security_training:1",
+          "acceptable_use:1",
+          "attendance:1"
+        ],
+        "answer": "The annual learning allowance is INR 12000 per employee. Training purchases require manager approval before payment.",
+        "citation": "training:1",
+        "correct": true
+      },
+      {
+        "question": "What is the standard notice period?",
+        "source": "notice_period",
+        "expected": "30 calendar days",
+        "relevant": [
+          "notice_period:1"
+        ],
+        "rank": [
+          "notice_period:1",
+          "devices:1",
+          "acceptable_use:1",
+          "annual_leave:1",
+          "attendance:1"
+        ],
+        "answer": "The standard notice period is 30 calendar days. HR must approve any changes to the notice period.",
+        "citation": "notice_period:1",
+        "correct": true
+      },
+      {
+        "question": "What are the core working hours?",
+        "source": "attendance",
+        "expected": "10 AM to 4 PM",
+        "relevant": [
+          "attendance:1"
+        ],
+        "rank": [
+          "attendance:1",
+          "remote_work:1",
+          "meeting_rooms:1",
+          "backups:1",
+          "onboarding:1"
+        ],
+        "answer": "Core working hours are 10 AM to 4 PM on working days. Employees record attendance in the HR portal.",
+        "citation": "attendance:1",
+        "correct": true
+      },
+      {
+        "question": "What is the minimum account password length?",
+        "source": "passwords",
+        "expected": "12 characters",
+        "relevant": [
+          "passwords:1"
+        ],
+        "rank": [
+          "passwords:1",
+          "acceptable_use:1",
+          "annual_leave:1",
+          "attendance:1",
+          "backups:1"
+        ],
+        "answer": "Account passwords must contain at least 12 characters. Employees must never share account passwords.",
+        "citation": "passwords:1",
+        "correct": true
+      },
+      {
+        "question": "When must suspected phishing emails be reported?",
+        "source": "incidents",
+        "expected": "one hour",
+        "relevant": [
+          "incidents:1"
+        ],
+        "rank": [
+          "incidents:1",
+          "acceptable_use:1",
+          "annual_leave:1",
+          "attendance:1",
+          "backups:1"
+        ],
+        "answer": "Suspected phishing emails must be reported to the IT security team within one hour. Do not open suspicious attachments.",
+        "citation": "incidents:1",
+        "correct": true
+      },
+      {
+        "question": "How often must work files be backed up?",
+        "source": "backups",
+        "expected": "24 hours",
+        "relevant": [
+          "backups:1"
+        ],
+        "rank": [
+          "backups:1",
+          "remote_work:1",
+          "acceptable_use:1",
+          "annual_leave:1",
+          "attendance:1"
+        ],
+        "answer": "Work files must be backed up every 24 hours to approved storage. Personal cloud accounts must not be used for work backups.",
+        "citation": "backups:1",
+        "correct": true
+      },
+      {
+        "question": "When is standard laptop replacement scheduled?",
+        "source": "devices",
+        "expected": "four years",
+        "relevant": [
+          "devices:1"
+        ],
+        "rank": [
+          "devices:1",
+          "notice_period:1",
+          "acceptable_use:1",
+          "annual_leave:1",
+          "attendance:1"
+        ],
+        "answer": "Standard laptop replacement is scheduled every four years. Faulty laptops may be assessed earlier by IT.",
+        "citation": "devices:1",
+        "correct": true
+      },
+      {
+        "question": "What approval is needed to install software?",
+        "source": "software",
+        "expected": "IT approval",
+        "relevant": [
+          "software:1"
+        ],
+        "rank": [
+          "software:1",
+          "acceptable_use:1",
+          "remote_work:1",
+          "training:1",
+          "annual_leave:1"
+        ],
+        "answer": "Software installation requires IT approval. Employees submit software requests through the service desk.",
+        "citation": "software:1",
+        "correct": true
+      },
+      {
+        "question": "How long are routine service desk records retained?",
+        "source": "retention",
+        "expected": "12 months",
+        "relevant": [
+          "retention:1"
+        ],
+        "rank": [
+          "retention:1",
+          "software:1",
+          "acceptable_use:1",
+          "annual_leave:1",
+          "attendance:1"
+        ],
+        "answer": "Routine service desk records are retained for 12 months. Authorized administrators handle deletion.",
+        "citation": "retention:1",
+        "correct": true
+      },
+      {
+        "question": "Maximum duration of a meeting room reservation?",
+        "source": "meeting_rooms",
+        "expected": "two hours",
+        "relevant": [
+          "meeting_rooms:1"
+        ],
+        "rank": [
+          "meeting_rooms:1",
+          "acceptable_use:1",
+          "annual_leave:1",
+          "attendance:1",
+          "backups:1"
+        ],
+        "answer": "Meeting rooms can be booked through the internal calendar for a maximum of two hours per reservation.",
+        "citation": "meeting_rooms:1",
+        "correct": true
+      },
+      {
+        "question": "Is multi-factor authentication mandatory for all accounts?",
+        "source": "mfa",
+        "expected": "mandatory",
+        "relevant": [
+          "mfa:1"
+        ],
+        "rank": [
+          "mfa:1",
+          "vpn:1",
+          "backups:1",
+          "acceptable_use:1",
+          "annual_leave:1"
+        ],
+        "answer": "Multi-factor authentication is mandatory for all employee accounts. IT assists with recovery when a device is lost.",
+        "citation": "mfa:1",
+        "correct": true
+      },
+      {
+        "question": "Where must visitors register?",
+        "source": "visitor_access",
+        "expected": "reception",
+        "relevant": [
+          "visitor_access:1"
+        ],
+        "rank": [
+          "visitor_access:1",
+          "acceptable_use:1",
+          "annual_leave:1",
+          "attendance:1",
+          "backups:1"
+        ],
+        "answer": "Visitors must register at reception and wear a temporary badge. The visitor badge must be returned to reception before leaving.",
+        "citation": "visitor_access:1",
+        "correct": true
+      },
+      {
+        "question": "What is required for access to restricted systems?",
+        "source": "acceptable_use",
+        "expected": "written approval",
+        "relevant": [
+          "acceptable_use:1"
+        ],
+        "rank": [
+          "acceptable_use:1",
+          "vpn:1",
+          "sick_leave:1",
+          "visitor_access:1",
+          "annual_leave:1"
+        ],
+        "answer": "Company devices are for authorized business use. Access to restricted systems requires written approval.",
+        "citation": "acceptable_use:1",
+        "correct": true
+      },
+      {
+        "question": "How frequently is security awareness training required?",
+        "source": "security_training",
+        "expected": "12 months",
+        "relevant": [
+          "security_training:1"
+        ],
+        "rank": [
+          "security_training:1",
+          "incidents:1",
+          "sick_leave:1",
+          "training:1",
+          "acceptable_use:1"
+        ],
+        "answer": "Security awareness training must be completed every 12 months. Completion is recorded in the learning portal.",
+        "citation": "security_training:1",
+        "correct": true
+      },
+      {
+        "question": "What is required for remote access to internal applications?",
+        "source": "vpn",
+        "expected": "VPN and multi-factor authentication",
+        "relevant": [
+          "vpn:1"
+        ],
+        "rank": [
+          "vpn:1",
+          "remote_work:1",
+          "meeting_rooms:1",
+          "sick_leave:1",
+          "acceptable_use:1"
+        ],
+        "answer": "Remote access to internal applications requires the company VPN and multi-factor authentication. IT handles VPN access requests.",
+        "citation": "vpn:1",
+        "correct": true
+      },
+      {
+        "question": "How far in advance must annual leave requests be submitted?",
+        "source": "annual_leave",
+        "expected": "five working days",
+        "relevant": [
+          "annual_leave:1"
+        ],
+        "rank": [
+          "annual_leave:1",
+          "sick_leave:1",
+          "training:1",
+          "travel_expenses:1",
+          "software:1"
+        ],
+        "answer": "Employees receive 18 days of annual leave per calendar year. Annual leave requests must be submitted through the HR portal at least five working days in advance.",
+        "citation": "annual_leave:1",
+        "correct": true
+      },
+      {
+        "question": "When is a medical certificate required for sick leave?",
+        "source": "sick_leave",
+        "expected": "more than two consecutive working days",
+        "relevant": [
+          "sick_leave:1"
+        ],
+        "rank": [
+          "sick_leave:1",
+          "annual_leave:1",
+          "acceptable_use:1",
+          "attendance:1",
+          "backups:1"
+        ],
+        "answer": "Employees receive 10 days of sick leave per calendar year. A medical certificate is required for sick leave lasting more than two consecutive working days.",
+        "citation": "sick_leave:1",
+        "correct": true
+      },
+      {
+        "question": "Who approves remote work?",
+        "source": "remote_work",
+        "expected": "manager approval",
+        "relevant": [
+          "remote_work:1"
+        ],
+        "rank": [
+          "remote_work:1",
+          "backups:1",
+          "vpn:1",
+          "acceptable_use:1",
+          "annual_leave:1"
+        ],
+        "answer": "Remote work is permitted up to two days per week with manager approval. Employees must remain available during agreed working hours.",
+        "citation": "remote_work:1",
+        "correct": true
+      },
+      {
+        "question": "What documents must accompany travel reimbursement claims?",
+        "source": "travel_expenses",
+        "expected": "itemized receipts and the approved travel request",
+        "relevant": [
+          "travel_expenses:1"
+        ],
+        "rank": [
+          "travel_expenses:1",
+          "acceptable_use:1",
+          "annual_leave:1",
+          "attendance:1",
+          "backups:1"
+        ],
+        "answer": "Travel reimbursement claims must be submitted within 30 calendar days of the trip. Attach itemized receipts and the approved travel request.",
+        "citation": "travel_expenses:1",
+        "correct": true
+      },
+      {
+        "question": "Where should employees record attendance?",
+        "source": "attendance",
+        "expected": "HR portal",
+        "relevant": [
+          "attendance:1"
+        ],
+        "rank": [
+          "attendance:1",
+          "passwords:1",
+          "onboarding:1",
+          "remote_work:1",
+          "software:1"
+        ],
+        "answer": "Core working hours are 10 AM to 4 PM on working days. Employees record attendance in the HR portal.",
+        "citation": "attendance:1",
+        "correct": true
+      },
+      {
+        "question": "Who handles deletion of service desk records?",
+        "source": "retention",
+        "expected": "Authorized administrators",
+        "relevant": [
+          "retention:1"
+        ],
+        "rank": [
+          "retention:1",
+          "software:1",
+          "vpn:1",
+          "acceptable_use:1",
+          "annual_leave:1"
+        ],
+        "answer": "Routine service desk records are retained for 12 months. Authorized administrators handle deletion.",
+        "citation": "retention:1",
+        "correct": true
+      },
+      {
+        "question": "Where are software requests submitted?",
+        "source": "software",
+        "expected": "service desk",
+        "relevant": [
+          "software:1"
+        ],
+        "rank": [
+          "software:1",
+          "annual_leave:1",
+          "travel_expenses:1",
+          "vpn:1",
+          "acceptable_use:1"
+        ],
+        "answer": "Software installation requires IT approval. Employees submit software requests through the service desk.",
+        "citation": "software:1",
+        "correct": true
+      },
+      {
+        "question": "What is the capital of Australia?",
+        "source": null,
+        "expected": null,
+        "relevant": [],
+        "rank": [
+          "acceptable_use:1",
+          "annual_leave:1",
+          "attendance:1",
+          "backups:1",
+          "devices:1"
+        ],
+        "answer": "I don't know.",
+        "citation": null,
+        "correct": true
+      },
+      {
+        "question": "Who won the cricket world cup in 2011?",
+        "source": null,
+        "expected": null,
+        "relevant": [],
+        "rank": [
+          "acceptable_use:1",
+          "annual_leave:1",
+          "attendance:1",
+          "backups:1",
+          "devices:1"
+        ],
+        "answer": "I don't know.",
+        "citation": null,
+        "correct": true
+      },
+      {
+        "question": "What is the recipe for chocolate cake?",
+        "source": null,
+        "expected": null,
+        "relevant": [],
+        "rank": [
+          "acceptable_use:1",
+          "annual_leave:1",
+          "attendance:1",
+          "backups:1",
+          "devices:1"
+        ],
+        "answer": "I don't know.",
+        "citation": null,
+        "correct": true
+      }
+    ],
+    "v2_hybrid": [
+      {
+        "question": "How many annual leave days are provided?",
+        "source": "annual_leave",
+        "expected": "18 days",
+        "relevant": [
+          "annual_leave:1"
+        ],
+        "rank": [
+          "annual_leave:1",
+          "sick_leave:1",
+          "attendance:1",
+          "training:1",
+          "onboarding:1"
+        ],
+        "answer": "Employees receive 18 days of annual leave per calendar year. Annual leave requests must be submitted through the HR portal at least five working days in advance.",
+        "citation": "annual_leave:1",
+        "correct": true
+      },
+      {
+        "question": "How many sick leave days are provided?",
+        "source": "sick_leave",
+        "expected": "10 days",
+        "relevant": [
+          "sick_leave:1"
+        ],
+        "rank": [
+          "sick_leave:1",
+          "annual_leave:1",
+          "attendance:1",
+          "onboarding:1",
+          "acceptable_use:1"
+        ],
+        "answer": "Employees receive 10 days of sick leave per calendar year. A medical certificate is required for sick leave lasting more than two consecutive working days.",
+        "citation": "sick_leave:1",
+        "correct": true
+      },
+      {
+        "question": "How many days per week is remote work permitted?",
+        "source": "remote_work",
+        "expected": "two days",
+        "relevant": [
+          "remote_work:1"
+        ],
+        "rank": [
+          "remote_work:1",
+          "backups:1",
+          "vpn:1",
+          "sick_leave:1",
+          "annual_leave:1"
+        ],
+        "answer": "Remote work is permitted up to two days per week with manager approval. Employees must remain available during agreed working hours.",
+        "citation": "remote_work:1",
+        "correct": true
+      },
+      {
+        "question": "What is the deadline for travel reimbursement claims?",
+        "source": "travel_expenses",
+        "expected": "30 calendar days",
+        "relevant": [
+          "travel_expenses:1"
+        ],
+        "rank": [
+          "travel_expenses:1",
+          "acceptable_use:1",
+          "mfa:1",
+          "meeting_rooms:1",
+          "notice_period:1"
+        ],
+        "answer": "Travel reimbursement claims must be submitted within 30 calendar days of the trip. Attach itemized receipts and the approved travel request.",
+        "citation": "travel_expenses:1",
+        "correct": true
+      },
+      {
+        "question": "When must new employees finish onboarding?",
+        "source": "onboarding",
+        "expected": "10 working days",
+        "relevant": [
+          "onboarding:1"
+        ],
+        "rank": [
+          "onboarding:1",
+          "attendance:1",
+          "passwords:1",
+          "software:1",
+          "remote_work:1"
+        ],
+        "answer": "New employees must finish onboarding within 10 working days of joining. HR provides the onboarding checklist.",
+        "citation": "onboarding:1",
+        "correct": true
+      },
+      {
+        "question": "What is the annual learning allowance?",
+        "source": "training",
+        "expected": "12000",
+        "relevant": [
+          "training:1"
+        ],
+        "rank": [
+          "training:1",
+          "annual_leave:1",
+          "security_training:1",
+          "notice_period:1",
+          "mfa:1"
+        ],
+        "answer": "The annual learning allowance is INR 12000 per employee. Training purchases require manager approval before payment.",
+        "citation": "training:1",
+        "correct": true
+      },
+      {
+        "question": "What is the standard notice period?",
+        "source": "notice_period",
+        "expected": "30 calendar days",
+        "relevant": [
+          "notice_period:1"
+        ],
+        "rank": [
+          "notice_period:1",
+          "devices:1",
+          "mfa:1",
+          "attendance:1",
+          "security_training:1"
+        ],
+        "answer": "The standard notice period is 30 calendar days. HR must approve any changes to the notice period.",
+        "citation": "notice_period:1",
+        "correct": true
+      },
+      {
+        "question": "What are the core working hours?",
+        "source": "attendance",
+        "expected": "10 AM to 4 PM",
+        "relevant": [
+          "attendance:1"
+        ],
+        "rank": [
+          "attendance:1",
+          "remote_work:1",
+          "meeting_rooms:1",
+          "onboarding:1",
+          "backups:1"
+        ],
+        "answer": "Core working hours are 10 AM to 4 PM on working days. Employees record attendance in the HR portal.",
+        "citation": "attendance:1",
+        "correct": true
+      },
+      {
+        "question": "What is the minimum account password length?",
+        "source": "passwords",
+        "expected": "12 characters",
+        "relevant": [
+          "passwords:1"
+        ],
+        "rank": [
+          "passwords:1",
+          "notice_period:1",
+          "mfa:1",
+          "devices:1",
+          "attendance:1"
+        ],
+        "answer": "Account passwords must contain at least 12 characters. Employees must never share account passwords.",
+        "citation": "passwords:1",
+        "correct": true
+      },
+      {
+        "question": "When must suspected phishing emails be reported?",
+        "source": "incidents",
+        "expected": "one hour",
+        "relevant": [
+          "incidents:1"
+        ],
+        "rank": [
+          "incidents:1",
+          "backups:1",
+          "mfa:1",
+          "devices:1",
+          "acceptable_use:1"
+        ],
+        "answer": "Suspected phishing emails must be reported to the IT security team within one hour. Do not open suspicious attachments.",
+        "citation": "incidents:1",
+        "correct": true
+      },
+      {
+        "question": "How often must work files be backed up?",
+        "source": "backups",
+        "expected": "24 hours",
+        "relevant": [
+          "backups:1"
+        ],
+        "rank": [
+          "backups:1",
+          "remote_work:1",
+          "devices:1",
+          "acceptable_use:1",
+          "annual_leave:1"
+        ],
+        "answer": "Work files must be backed up every 24 hours to approved storage. Personal cloud accounts must not be used for work backups.",
+        "citation": "backups:1",
+        "correct": true
+      },
+      {
+        "question": "When is standard laptop replacement scheduled?",
+        "source": "devices",
+        "expected": "four years",
+        "relevant": [
+          "devices:1"
+        ],
+        "rank": [
+          "devices:1",
+          "notice_period:1",
+          "mfa:1",
+          "acceptable_use:1",
+          "annual_leave:1"
+        ],
+        "answer": "Standard laptop replacement is scheduled every four years. Faulty laptops may be assessed earlier by IT.",
+        "citation": "devices:1",
+        "correct": true
+      },
+      {
+        "question": "What approval is needed to install software?",
+        "source": "software",
+        "expected": "IT approval",
+        "relevant": [
+          "software:1"
+        ],
+        "rank": [
+          "software:1",
+          "remote_work:1",
+          "acceptable_use:1",
+          "training:1",
+          "devices:1"
+        ],
+        "answer": "Software installation requires IT approval. Employees submit software requests through the service desk.",
+        "citation": "software:1",
+        "correct": true
+      },
+      {
+        "question": "How long are routine service desk records retained?",
+        "source": "retention",
+        "expected": "12 months",
+        "relevant": [
+          "retention:1"
+        ],
+        "rank": [
+          "retention:1",
+          "software:1",
+          "acceptable_use:1",
+          "annual_leave:1",
+          "attendance:1"
+        ],
+        "answer": "Routine service desk records are retained for 12 months. Authorized administrators handle deletion.",
+        "citation": "retention:1",
+        "correct": true
+      },
+      {
+        "question": "Maximum duration of a meeting room reservation?",
+        "source": "meeting_rooms",
+        "expected": "two hours",
+        "relevant": [
+          "meeting_rooms:1"
+        ],
+        "rank": [
+          "meeting_rooms:1",
+          "acceptable_use:1",
+          "annual_leave:1",
+          "mfa:1",
+          "attendance:1"
+        ],
+        "answer": "Meeting rooms can be booked through the internal calendar for a maximum of two hours per reservation.",
+        "citation": "meeting_rooms:1",
+        "correct": true
+      },
+      {
+        "question": "Is multi-factor authentication mandatory for all accounts?",
+        "source": "mfa",
+        "expected": "mandatory",
+        "relevant": [
+          "mfa:1"
+        ],
+        "rank": [
+          "mfa:1",
+          "vpn:1",
+          "backups:1",
+          "acceptable_use:1",
+          "devices:1"
+        ],
+        "answer": "Multi-factor authentication is mandatory for all employee accounts. IT assists with recovery when a device is lost.",
+        "citation": "mfa:1",
+        "correct": true
+      },
+      {
+        "question": "Where must visitors register?",
+        "source": "visitor_access",
+        "expected": "reception",
+        "relevant": [
+          "visitor_access:1"
+        ],
+        "rank": [
+          "visitor_access:1",
+          "acceptable_use:1",
+          "annual_leave:1",
+          "attendance:1",
+          "backups:1"
+        ],
+        "answer": "Visitors must register at reception and wear a temporary badge. The visitor badge must be returned to reception before leaving.",
+        "citation": "visitor_access:1",
+        "correct": true
+      },
+      {
+        "question": "What is required for access to restricted systems?",
+        "source": "acceptable_use",
+        "expected": "written approval",
+        "relevant": [
+          "acceptable_use:1"
+        ],
+        "rank": [
+          "acceptable_use:1",
+          "sick_leave:1",
+          "vpn:1",
+          "visitor_access:1",
+          "backups:1"
+        ],
+        "answer": "Company devices are for authorized business use. Access to restricted systems requires written approval.",
+        "citation": "acceptable_use:1",
+        "correct": true
+      },
+      {
+        "question": "How frequently is security awareness training required?",
+        "source": "security_training",
+        "expected": "12 months",
+        "relevant": [
+          "security_training:1"
+        ],
+        "rank": [
+          "security_training:1",
+          "incidents:1",
+          "sick_leave:1",
+          "training:1",
+          "acceptable_use:1"
+        ],
+        "answer": "Security awareness training must be completed every 12 months. Completion is recorded in the learning portal.",
+        "citation": "security_training:1",
+        "correct": true
+      },
+      {
+        "question": "What is required for remote access to internal applications?",
+        "source": "vpn",
+        "expected": "VPN and multi-factor authentication",
+        "relevant": [
+          "vpn:1"
+        ],
+        "rank": [
+          "vpn:1",
+          "remote_work:1",
+          "sick_leave:1",
+          "meeting_rooms:1",
+          "acceptable_use:1"
+        ],
+        "answer": "Remote access to internal applications requires the company VPN and multi-factor authentication. IT handles VPN access requests.",
+        "citation": "vpn:1",
+        "correct": true
+      },
+      {
+        "question": "How far in advance must annual leave requests be submitted?",
+        "source": "annual_leave",
+        "expected": "five working days",
+        "relevant": [
+          "annual_leave:1"
+        ],
+        "rank": [
+          "annual_leave:1",
+          "sick_leave:1",
+          "training:1",
+          "travel_expenses:1",
+          "software:1"
+        ],
+        "answer": "Employees receive 18 days of annual leave per calendar year. Annual leave requests must be submitted through the HR portal at least five working days in advance.",
+        "citation": "annual_leave:1",
+        "correct": true
+      },
+      {
+        "question": "When is a medical certificate required for sick leave?",
+        "source": "sick_leave",
+        "expected": "more than two consecutive working days",
+        "relevant": [
+          "sick_leave:1"
+        ],
+        "rank": [
+          "sick_leave:1",
+          "annual_leave:1",
+          "acceptable_use:1",
+          "mfa:1",
+          "meeting_rooms:1"
+        ],
+        "answer": "Employees receive 10 days of sick leave per calendar year. A medical certificate is required for sick leave lasting more than two consecutive working days.",
+        "citation": "sick_leave:1",
+        "correct": true
+      },
+      {
+        "question": "Who approves remote work?",
+        "source": "remote_work",
+        "expected": "manager approval",
+        "relevant": [
+          "remote_work:1"
+        ],
+        "rank": [
+          "remote_work:1",
+          "backups:1",
+          "vpn:1",
+          "acceptable_use:1",
+          "annual_leave:1"
+        ],
+        "answer": "Remote work is permitted up to two days per week with manager approval. Employees must remain available during agreed working hours.",
+        "citation": "remote_work:1",
+        "correct": true
+      },
+      {
+        "question": "What documents must accompany travel reimbursement claims?",
+        "source": "travel_expenses",
+        "expected": "itemized receipts and the approved travel request",
+        "relevant": [
+          "travel_expenses:1"
+        ],
+        "rank": [
+          "travel_expenses:1",
+          "acceptable_use:1",
+          "annual_leave:1",
+          "attendance:1",
+          "backups:1"
+        ],
+        "answer": "Travel reimbursement claims must be submitted within 30 calendar days of the trip. Attach itemized receipts and the approved travel request.",
+        "citation": "travel_expenses:1",
+        "correct": true
+      },
+      {
+        "question": "Where should employees record attendance?",
+        "source": "attendance",
+        "expected": "HR portal",
+        "relevant": [
+          "attendance:1"
+        ],
+        "rank": [
+          "attendance:1",
+          "passwords:1",
+          "software:1",
+          "onboarding:1",
+          "remote_work:1"
+        ],
+        "answer": "Core working hours are 10 AM to 4 PM on working days. Employees record attendance in the HR portal.",
+        "citation": "attendance:1",
+        "correct": true
+      },
+      {
+        "question": "Who handles deletion of service desk records?",
+        "source": "retention",
+        "expected": "Authorized administrators",
+        "relevant": [
+          "retention:1"
+        ],
+        "rank": [
+          "retention:1",
+          "software:1",
+          "vpn:1",
+          "acceptable_use:1",
+          "annual_leave:1"
+        ],
+        "answer": "Routine service desk records are retained for 12 months. Authorized administrators handle deletion.",
+        "citation": "retention:1",
+        "correct": true
+      },
+      {
+        "question": "Where are software requests submitted?",
+        "source": "software",
+        "expected": "service desk",
+        "relevant": [
+          "software:1"
+        ],
+        "rank": [
+          "software:1",
+          "annual_leave:1",
+          "travel_expenses:1",
+          "acceptable_use:1",
+          "vpn:1"
+        ],
+        "answer": "Software installation requires IT approval. Employees submit software requests through the service desk.",
+        "citation": "software:1",
+        "correct": true
+      },
+      {
+        "question": "What is the capital of Australia?",
+        "source": null,
+        "expected": null,
+        "relevant": [],
+        "rank": [
+          "annual_leave:1",
+          "meeting_rooms:1",
+          "onboarding:1",
+          "notice_period:1",
+          "attendance:1"
+        ],
+        "answer": "I don't know.",
+        "citation": null,
+        "correct": true
+      },
+      {
+        "question": "Who won the cricket world cup in 2011?",
+        "source": null,
+        "expected": null,
+        "relevant": [],
+        "rank": [
+          "annual_leave:1",
+          "attendance:1",
+          "notice_period:1",
+          "acceptable_use:1",
+          "security_training:1"
+        ],
+        "answer": "I don't know.",
+        "citation": null,
+        "correct": true
+      },
+      {
+        "question": "What is the recipe for chocolate cake?",
+        "source": null,
+        "expected": null,
+        "relevant": [],
+        "rank": [
+          "acceptable_use:1",
+          "mfa:1",
+          "meeting_rooms:1",
+          "notice_period:1",
+          "backups:1"
+        ],
+        "answer": "I don't know.",
+        "citation": null,
+        "correct": true
+      }
+    ],
+    "v2_rerank": [
+      {
+        "question": "How many annual leave days are provided?",
+        "source": "annual_leave",
+        "expected": "18 days",
+        "relevant": [
+          "annual_leave:1"
+        ],
+        "rank": [
+          "annual_leave:1",
+          "sick_leave:1",
+          "notice_period:1",
+          "remote_work:1",
+          "travel_expenses:1"
+        ],
+        "answer": "Employees receive 18 days of annual leave per calendar year. Annual leave requests must be submitted through the HR portal at least five working days in advance.",
+        "citation": "annual_leave:1",
+        "correct": true
+      },
+      {
+        "question": "How many sick leave days are provided?",
+        "source": "sick_leave",
+        "expected": "10 days",
+        "relevant": [
+          "sick_leave:1"
+        ],
+        "rank": [
+          "sick_leave:1",
+          "annual_leave:1",
+          "remote_work:1",
+          "notice_period:1",
+          "travel_expenses:1"
+        ],
+        "answer": "Employees receive 10 days of sick leave per calendar year. A medical certificate is required for sick leave lasting more than two consecutive working days.",
+        "citation": "sick_leave:1",
+        "correct": true
+      },
+      {
+        "question": "How many days per week is remote work permitted?",
+        "source": "remote_work",
+        "expected": "two days",
+        "relevant": [
+          "remote_work:1"
+        ],
+        "rank": [
+          "remote_work:1",
+          "sick_leave:1",
+          "annual_leave:1",
+          "onboarding:1",
+          "backups:1"
+        ],
+        "answer": "Remote work is permitted up to two days per week with manager approval. Employees must remain available during agreed working hours.",
+        "citation": "remote_work:1",
+        "correct": true
+      },
+      {
+        "question": "What is the deadline for travel reimbursement claims?",
+        "source": "travel_expenses",
+        "expected": "30 calendar days",
+        "relevant": [
+          "travel_expenses:1"
+        ],
+        "rank": [
+          "travel_expenses:1",
+          "notice_period:1",
+          "annual_leave:1",
+          "devices:1",
+          "meeting_rooms:1"
+        ],
+        "answer": "Travel reimbursement claims must be submitted within 30 calendar days of the trip. Attach itemized receipts and the approved travel request.",
+        "citation": "travel_expenses:1",
+        "correct": true
+      },
+      {
+        "question": "When must new employees finish onboarding?",
+        "source": "onboarding",
+        "expected": "10 working days",
+        "relevant": [
+          "onboarding:1"
+        ],
+        "rank": [
+          "onboarding:1",
+          "remote_work:1",
+          "annual_leave:1",
+          "software:1",
+          "sick_leave:1"
+        ],
+        "answer": "New employees must finish onboarding within 10 working days of joining. HR provides the onboarding checklist.",
+        "citation": "onboarding:1",
+        "correct": true
+      },
+      {
+        "question": "What is the annual learning allowance?",
+        "source": "training",
+        "expected": "12000",
+        "relevant": [
+          "training:1"
+        ],
+        "rank": [
+          "training:1",
+          "annual_leave:1",
+          "security_training:1",
+          "devices:1",
+          "notice_period:1"
+        ],
+        "answer": "The annual learning allowance is INR 12000 per employee. Training purchases require manager approval before payment.",
+        "citation": "training:1",
+        "correct": true
+      },
+      {
+        "question": "What is the standard notice period?",
+        "source": "notice_period",
+        "expected": "30 calendar days",
+        "relevant": [
+          "notice_period:1"
+        ],
+        "rank": [
+          "notice_period:1",
+          "devices:1",
+          "annual_leave:1",
+          "meeting_rooms:1",
+          "onboarding:1"
+        ],
+        "answer": "The standard notice period is 30 calendar days. HR must approve any changes to the notice period.",
+        "citation": "notice_period:1",
+        "correct": true
+      },
+      {
+        "question": "What are the core working hours?",
+        "source": "attendance",
+        "expected": "10 AM to 4 PM",
+        "relevant": [
+          "attendance:1"
+        ],
+        "rank": [
+          "attendance:1",
+          "remote_work:1",
+          "backups:1",
+          "onboarding:1",
+          "meeting_rooms:1"
+        ],
+        "answer": "Core working hours are 10 AM to 4 PM on working days. Employees record attendance in the HR portal.",
+        "citation": "attendance:1",
+        "correct": true
+      },
+      {
+        "question": "What is the minimum account password length?",
+        "source": "passwords",
+        "expected": "12 characters",
+        "relevant": [
+          "passwords:1"
+        ],
+        "rank": [
+          "passwords:1",
+          "mfa:1",
+          "security_training:1",
+          "training:1",
+          "notice_period:1"
+        ],
+        "answer": "Account passwords must contain at least 12 characters. Employees must never share account passwords.",
+        "citation": "passwords:1",
+        "correct": true
+      },
+      {
+        "question": "When must suspected phishing emails be reported?",
+        "source": "incidents",
+        "expected": "one hour",
+        "relevant": [
+          "incidents:1"
+        ],
+        "rank": [
+          "incidents:1",
+          "security_training:1",
+          "backups:1",
+          "notice_period:1",
+          "mfa:1"
+        ],
+        "answer": "Suspected phishing emails must be reported to the IT security team within one hour. Do not open suspicious attachments.",
+        "citation": "incidents:1",
+        "correct": true
+      },
+      {
+        "question": "How often must work files be backed up?",
+        "source": "backups",
+        "expected": "24 hours",
+        "relevant": [
+          "backups:1"
+        ],
+        "rank": [
+          "backups:1",
+          "remote_work:1",
+          "annual_leave:1",
+          "security_training:1",
+          "incidents:1"
+        ],
+        "answer": "Work files must be backed up every 24 hours to approved storage. Personal cloud accounts must not be used for work backups.",
+        "citation": "backups:1",
+        "correct": true
+      },
+      {
+        "question": "When is standard laptop replacement scheduled?",
+        "source": "devices",
+        "expected": "four years",
+        "relevant": [
+          "devices:1"
+        ],
+        "rank": [
+          "devices:1",
+          "notice_period:1",
+          "acceptable_use:1",
+          "remote_work:1",
+          "mfa:1"
+        ],
+        "answer": "Standard laptop replacement is scheduled every four years. Faulty laptops may be assessed earlier by IT.",
+        "citation": "devices:1",
+        "correct": true
+      },
+      {
+        "question": "What approval is needed to install software?",
+        "source": "software",
+        "expected": "IT approval",
+        "relevant": [
+          "software:1"
+        ],
+        "rank": [
+          "software:1",
+          "acceptable_use:1",
+          "backups:1",
+          "remote_work:1",
+          "training:1"
+        ],
+        "answer": "Software installation requires IT approval. Employees submit software requests through the service desk.",
+        "citation": "software:1",
+        "correct": true
+      },
+      {
+        "question": "How long are routine service desk records retained?",
+        "source": "retention",
+        "expected": "12 months",
+        "relevant": [
+          "retention:1"
+        ],
+        "rank": [
+          "retention:1",
+          "annual_leave:1",
+          "backups:1",
+          "devices:1",
+          "incidents:1"
+        ],
+        "answer": "Routine service desk records are retained for 12 months. Authorized administrators handle deletion.",
+        "citation": "retention:1",
+        "correct": true
+      },
+      {
+        "question": "Maximum duration of a meeting room reservation?",
+        "source": "meeting_rooms",
+        "expected": "two hours",
+        "relevant": [
+          "meeting_rooms:1"
+        ],
+        "rank": [
+          "meeting_rooms:1",
+          "onboarding:1",
+          "sick_leave:1",
+          "annual_leave:1",
+          "attendance:1"
+        ],
+        "answer": "Meeting rooms can be booked through the internal calendar for a maximum of two hours per reservation.",
+        "citation": "meeting_rooms:1",
+        "correct": true
+      },
+      {
+        "question": "Is multi-factor authentication mandatory for all accounts?",
+        "source": "mfa",
+        "expected": "mandatory",
+        "relevant": [
+          "mfa:1"
+        ],
+        "rank": [
+          "mfa:1",
+          "vpn:1",
+          "acceptable_use:1",
+          "backups:1",
+          "retention:1"
+        ],
+        "answer": "Multi-factor authentication is mandatory for all employee accounts. IT assists with recovery when a device is lost.",
+        "citation": "mfa:1",
+        "correct": true
+      },
+      {
+        "question": "Where must visitors register?",
+        "source": "visitor_access",
+        "expected": "reception",
+        "relevant": [
+          "visitor_access:1"
+        ],
+        "rank": [
+          "visitor_access:1",
+          "meeting_rooms:1",
+          "annual_leave:1",
+          "acceptable_use:1",
+          "notice_period:1"
+        ],
+        "answer": "Visitors must register at reception and wear a temporary badge. The visitor badge must be returned to reception before leaving.",
+        "citation": "visitor_access:1",
+        "correct": true
+      },
+      {
+        "question": "What is required for access to restricted systems?",
+        "source": "acceptable_use",
+        "expected": "written approval",
+        "relevant": [
+          "acceptable_use:1"
+        ],
+        "rank": [
+          "acceptable_use:1",
+          "vpn:1",
+          "visitor_access:1",
+          "mfa:1",
+          "sick_leave:1"
+        ],
+        "answer": "Company devices are for authorized business use. Access to restricted systems requires written approval.",
+        "citation": "acceptable_use:1",
+        "correct": true
+      },
+      {
+        "question": "How frequently is security awareness training required?",
+        "source": "security_training",
+        "expected": "12 months",
+        "relevant": [
+          "security_training:1"
+        ],
+        "rank": [
+          "security_training:1",
+          "incidents:1",
+          "sick_leave:1",
+          "devices:1",
+          "annual_leave:1"
+        ],
+        "answer": "Security awareness training must be completed every 12 months. Completion is recorded in the learning portal.",
+        "citation": "security_training:1",
+        "correct": true
+      },
+      {
+        "question": "What is required for remote access to internal applications?",
+        "source": "vpn",
+        "expected": "VPN and multi-factor authentication",
+        "relevant": [
+          "vpn:1"
+        ],
+        "rank": [
+          "vpn:1",
+          "remote_work:1",
+          "acceptable_use:1",
+          "meeting_rooms:1",
+          "visitor_access:1"
+        ],
+        "answer": "Remote access to internal applications requires the company VPN and multi-factor authentication. IT handles VPN access requests.",
+        "citation": "vpn:1",
+        "correct": true
+      },
+      {
+        "question": "How far in advance must annual leave requests be submitted?",
+        "source": "annual_leave",
+        "expected": "five working days",
+        "relevant": [
+          "annual_leave:1"
+        ],
+        "rank": [
+          "annual_leave:1",
+          "travel_expenses:1",
+          "sick_leave:1",
+          "training:1",
+          "devices:1"
+        ],
+        "answer": "Employees receive 18 days of annual leave per calendar year. Annual leave requests must be submitted through the HR portal at least five working days in advance.",
+        "citation": "annual_leave:1",
+        "correct": true
+      },
+      {
+        "question": "When is a medical certificate required for sick leave?",
+        "source": "sick_leave",
+        "expected": "more than two consecutive working days",
+        "relevant": [
+          "sick_leave:1"
+        ],
+        "rank": [
+          "sick_leave:1",
+          "annual_leave:1",
+          "mfa:1",
+          "retention:1",
+          "acceptable_use:1"
+        ],
+        "answer": "Employees receive 10 days of sick leave per calendar year. A medical certificate is required for sick leave lasting more than two consecutive working days.",
+        "citation": "sick_leave:1",
+        "correct": true
+      },
+      {
+        "question": "Who approves remote work?",
+        "source": "remote_work",
+        "expected": "manager approval",
+        "relevant": [
+          "remote_work:1"
+        ],
+        "rank": [
+          "remote_work:1",
+          "acceptable_use:1",
+          "vpn:1",
+          "backups:1",
+          "mfa:1"
+        ],
+        "answer": "Remote work is permitted up to two days per week with manager approval. Employees must remain available during agreed working hours.",
+        "citation": "remote_work:1",
+        "correct": true
+      },
+      {
+        "question": "What documents must accompany travel reimbursement claims?",
+        "source": "travel_expenses",
+        "expected": "itemized receipts and the approved travel request",
+        "relevant": [
+          "travel_expenses:1"
+        ],
+        "rank": [
+          "travel_expenses:1",
+          "annual_leave:1",
+          "notice_period:1",
+          "acceptable_use:1",
+          "mfa:1"
+        ],
+        "answer": "Travel reimbursement claims must be submitted within 30 calendar days of the trip. Attach itemized receipts and the approved travel request.",
+        "citation": "travel_expenses:1",
+        "correct": true
+      },
+      {
+        "question": "Where should employees record attendance?",
+        "source": "attendance",
+        "expected": "HR portal",
+        "relevant": [
+          "attendance:1"
+        ],
+        "rank": [
+          "attendance:1",
+          "annual_leave:1",
+          "sick_leave:1",
+          "onboarding:1",
+          "remote_work:1"
+        ],
+        "answer": "Core working hours are 10 AM to 4 PM on working days. Employees record attendance in the HR portal.",
+        "citation": "attendance:1",
+        "correct": true
+      },
+      {
+        "question": "Who handles deletion of service desk records?",
+        "source": "retention",
+        "expected": "Authorized administrators",
+        "relevant": [
+          "retention:1"
+        ],
+        "rank": [
+          "retention:1",
+          "software:1",
+          "vpn:1",
+          "attendance:1",
+          "backups:1"
+        ],
+        "answer": "Routine service desk records are retained for 12 months. Authorized administrators handle deletion.",
+        "citation": "retention:1",
+        "correct": true
+      },
+      {
+        "question": "Where are software requests submitted?",
+        "source": "software",
+        "expected": "service desk",
+        "relevant": [
+          "software:1"
+        ],
+        "rank": [
+          "software:1",
+          "annual_leave:1",
+          "vpn:1",
+          "travel_expenses:1",
+          "acceptable_use:1"
+        ],
+        "answer": "Software installation requires IT approval. Employees submit software requests through the service desk.",
+        "citation": "software:1",
+        "correct": true
+      },
+      {
+        "question": "What is the capital of Australia?",
+        "source": null,
+        "expected": null,
+        "relevant": [],
+        "rank": [
+          "notice_period:1",
+          "mfa:1",
+          "sick_leave:1",
+          "devices:1",
+          "annual_leave:1"
+        ],
+        "answer": "I don't know.",
+        "citation": null,
+        "correct": true
+      },
+      {
+        "question": "Who won the cricket world cup in 2011?",
+        "source": null,
+        "expected": null,
+        "relevant": [],
+        "rank": [
+          "backups:1",
+          "incidents:1",
+          "attendance:1",
+          "annual_leave:1",
+          "security_training:1"
+        ],
+        "answer": "I don't know.",
+        "citation": null,
+        "correct": true
+      },
+      {
+        "question": "What is the recipe for chocolate cake?",
+        "source": null,
+        "expected": null,
+        "relevant": [],
+        "rank": [
+          "mfa:1",
+          "annual_leave:1",
+          "backups:1",
+          "security_training:1",
+          "notice_period:1"
+        ],
+        "answer": "I don't know.",
+        "citation": null,
+        "correct": true
+      }
+    ]
+  }
+}

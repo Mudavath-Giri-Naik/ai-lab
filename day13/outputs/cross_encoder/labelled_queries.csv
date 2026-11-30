@@ -1,0 +1,31 @@
+question,source,expected
+How many annual leave days are provided?,annual_leave,18 days
+How many sick leave days are provided?,sick_leave,10 days
+How many days per week is remote work permitted?,remote_work,two days
+What is the deadline for travel reimbursement claims?,travel_expenses,30 calendar days
+When must new employees finish onboarding?,onboarding,10 working days
+What is the annual learning allowance?,training,12000
+What is the standard notice period?,notice_period,30 calendar days
+What are the core working hours?,attendance,10 AM to 4 PM
+What is the minimum account password length?,passwords,12 characters
+When must suspected phishing emails be reported?,incidents,one hour
+How often must work files be backed up?,backups,24 hours
+When is standard laptop replacement scheduled?,devices,four years
+What approval is needed to install software?,software,IT approval
+How long are routine service desk records retained?,retention,12 months
+Maximum duration of a meeting room reservation?,meeting_rooms,two hours
+Is multi-factor authentication mandatory for all accounts?,mfa,mandatory
+Where must visitors register?,visitor_access,reception
+What is required for access to restricted systems?,acceptable_use,written approval
+How frequently is security awareness training required?,security_training,12 months
+What is required for remote access to internal applications?,vpn,VPN and multi-factor authentication
+How far in advance must annual leave requests be submitted?,annual_leave,five working days
+When is a medical certificate required for sick leave?,sick_leave,more than two consecutive working days
+Who approves remote work?,remote_work,manager approval
+What documents must accompany travel reimbursement claims?,travel_expenses,itemized receipts and the approved travel request
+Where should employees record attendance?,attendance,HR portal
+Who handles deletion of service desk records?,retention,Authorized administrators
+Where are software requests submitted?,software,service desk
+What is the capital of Australia?,,
+Who won the cricket world cup in 2011?,,
+What is the recipe for chocolate cake?,,

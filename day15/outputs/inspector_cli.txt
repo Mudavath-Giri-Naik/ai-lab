@@ -1,0 +1,143 @@
+# MCP Inspector 2.13.0 - CLI mode, read-only stdio server (token redacted)
+## tools/list
+[11/29/26 21:17:00] INFO     Processing request of type           server.py:733
+                             ListToolsRequest                                  
+{
+  "tools": [
+    {
+      "name": "search_docs",
+      "description": "Search the policy corpus using the Day 13 retriever.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "title": "Query",
+            "type": "string"
+          }
+        },
+        "required": [
+          "query"
+        ],
+        "title": "search_docsArguments"
+      }
+    },
+    {
+      "name": "search_kb",
+      "description": "Read policy answers with citations.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "title": "Query",
+            "type": "string"
+          }
+        },
+        "required": [
+          "query"
+        ],
+        "title": "search_kbArguments"
+      }
+    },
+    {
+      "name": "get_ticket",
+      "description": "Read a training ticket.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "ticket_id": {
+            "title": "Ticket Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "ticket_id"
+        ],
+        "title": "get_ticketArguments"
+      }
+    },
+    {
+      "name": "create_ticket",
+      "description": "Create a training ticket only with operator-approved subject and write scope.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "subject": {
+            "title": "Subject",
+            "type": "string"
+          }
+        },
+        "required": [
+          "subject"
+        ],
+        "title": "create_ticketArguments"
+      }
+    }
+  ]
+}
+## resources/list
+[11/29/26 21:17:10] INFO     Processing request of type           server.py:733
+                             ListResourcesRequest                              
+{
+  "resources": [
+    {
+      "name": "policy",
+      "uri": "helpdesk://policy",
+      "description": "",
+      "mimeType": "text/plain"
+    }
+  ]
+}
+## resources/read helpdesk://policy
+[11/29/26 21:17:19] INFO     Processing request of type           server.py:733
+                             ReadResourceRequest                               
+{
+  "contents": [
+    {
+      "uri": "helpdesk://policy",
+      "mimeType": "text/plain",
+      "text": "Read-only helpdesk policy search and ticket lookup; creation needs separate approval."
+    }
+  ]
+}
+## tools/call search_docs 'minimum password length'
+[11/29/26 21:17:28] INFO     Processing request of type           server.py:733
+                             ListToolsRequest                                  
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\n  \"answer\": \"Account passwords must contain at least 12 characters. Employees must never share account passwords.\",\n  \"citation\": \"passwords:1\"\n}"
+    }
+  ],
+  "isError": false
+}
+## tools/call get_ticket T001
+[11/29/26 21:17:38] INFO     Processing request of type           server.py:733
+                             ListToolsRequest                                  
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\n  \"subject\": \"VPN unavailable\",\n  \"state\": \"open\"\n}"
+    }
+  ],
+  "isError": false
+}
+## tools/call create_ticket (must be denied)
+[11/29/26 21:17:46] INFO     Processing request of type           server.py:733
+                             ListToolsRequest                                  
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\n  \"status\": \"forbidden\"\n}"
+    }
+  ],
+  "isError": false
+}

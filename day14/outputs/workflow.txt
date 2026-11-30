@@ -1,0 +1,7 @@
+$ uv run python day14/agent.py workflow
+Structured routing / parallel handlers (test fixtures)
+invoice issue -> ('billing', 'Review invoice reference')
+VPN issue -> ('tech', 'Check VPN connection')
+hello -> ('other', 'Ask for more details')
+3 handlers x 0.05s each finished in 0.05s (sequential would take >= 0.15s)
+exit=0

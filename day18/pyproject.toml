@@ -1,0 +1,9 @@
+[project]
+name = "day18-policy-service"
+version = "0.1.0"
+requires-python = ">=3.12,<3.14"
+dependencies = ["fastapi>=0.115,<1", "uvicorn>=0.30,<1", "httpx==0.28.1", "pydantic>=2.8,<3", "numpy>=1.26,<3", "scikit-learn>=1.5,<2"]
+[dependency-groups]
+dev = ["pytest>=8,<10"]
+[tool.uv]
+package = false

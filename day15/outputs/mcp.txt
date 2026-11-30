@@ -1,0 +1,27 @@
+[11/29/26 21:11:59] INFO     Processing request of type           server.py:733
+                             ListToolsRequest                                  
+                    INFO     Processing request of type           server.py:733
+                             ListResourcesRequest                              
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     Processing request of type           server.py:733
+                             ReadResourceRequest                               
+Tools: ['search_docs', 'search_kb', 'get_ticket', 'create_ticket']
+Resources: ['helpdesk://policy']
+search_docs [TextContent(type='text', text='{\n  "answer": "Account passwords must contain at least 12 characters. Employees must never share account passwords.",\n  "citation": "passwords:1"\n}', annotations=None, meta=None)]
+search_kb [TextContent(type='text', text='{\n  "answer": "Remote access to internal applications requires the company VPN and multi-factor authentication. IT handles VPN access requests.",\n  "citation": "vpn:1"\n}', annotations=None, meta=None)]
+get_ticket [TextContent(type='text', text='{\n  "subject": "VPN unavailable",\n  "state": "open"\n}', annotations=None, meta=None)]
+create_ticket [TextContent(type='text', text='{\n  "status": "approval_required"\n}', annotations=None, meta=None)]
+create_ticket [TextContent(type='text', text='{\n  "status": "created",\n  "ticket_id": "T002"\n}', annotations=None, meta=None)]
+create_ticket [TextContent(type='text', text='{\n  "status": "approval_required"\n}', annotations=None, meta=None)]
+Resource: [TextResourceContents(uri=AnyUrl('helpdesk://policy'), mimeType='text/plain', meta=None, text='Read-only helpdesk policy search and ticket lookup; creation needs separate approval.')]

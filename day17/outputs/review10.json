@@ -1,0 +1,102 @@
+[
+  {
+    "id": "R01",
+    "question": "How many annual leave days are provided?",
+    "answer": "Employees receive 18 days of annual leave per calendar year. Annual leave requests must be submitted through the HR portal at least five working days in advance.",
+    "citation": "annual_leave:1",
+    "source": "annual_leave",
+    "expected": "18 days",
+    "label": "pass",
+    "reason": "Expected policy fact and citation present"
+  },
+  {
+    "id": "R02",
+    "question": "How many sick leave days are provided?",
+    "answer": "Employees receive 10 days of sick leave per calendar year. A medical certificate is required for sick leave lasting more than two consecutive working days.",
+    "citation": "sick_leave:1",
+    "source": "sick_leave",
+    "expected": "10 days",
+    "label": "pass",
+    "reason": "Expected policy fact and citation present"
+  },
+  {
+    "id": "R03",
+    "question": "How many days per week is remote work permitted?",
+    "answer": "Remote work is permitted up to two days per week with manager approval. Employees must remain available during agreed working hours.",
+    "citation": "remote_work:1",
+    "source": "remote_work",
+    "expected": "two days",
+    "label": "pass",
+    "reason": "Expected policy fact and citation present"
+  },
+  {
+    "id": "R04",
+    "question": "What is the deadline for travel reimbursement claims?",
+    "answer": "Travel reimbursement claims must be submitted within 30 calendar days of the trip. Attach itemized receipts and the approved travel request.",
+    "citation": "travel_expenses:1",
+    "source": "travel_expenses",
+    "expected": "30 calendar days",
+    "label": "pass",
+    "reason": "Expected policy fact and citation present"
+  },
+  {
+    "id": "R05",
+    "question": "When must new employees finish onboarding?",
+    "answer": "New employees must finish onboarding within 10 working days of joining. HR provides the onboarding checklist.",
+    "citation": "onboarding:1",
+    "source": "onboarding",
+    "expected": "10 working days",
+    "label": "pass",
+    "reason": "Expected policy fact and citation present"
+  },
+  {
+    "id": "R06",
+    "question": "What is the annual learning allowance?",
+    "answer": "The annual learning allowance is INR 12000 per employee. Training purchases require manager approval before payment.",
+    "citation": "training:1",
+    "source": "training",
+    "expected": "12000",
+    "label": "pass",
+    "reason": "Expected policy fact and citation present"
+  },
+  {
+    "id": "R07",
+    "question": "What is the standard notice period?",
+    "answer": "The standard notice period is 30 calendar days. HR must approve any changes to the notice period.",
+    "citation": "notice_period:1",
+    "source": "notice_period",
+    "expected": "30 calendar days",
+    "label": "pass",
+    "reason": "Expected policy fact and citation present"
+  },
+  {
+    "id": "R08",
+    "question": "What are the core working hours?",
+    "answer": "Core working hours are 10 AM to 4 PM on working days. Employees record attendance in the HR portal.",
+    "citation": "attendance:1",
+    "source": "attendance",
+    "expected": "10 AM to 4 PM",
+    "label": "pass",
+    "reason": "Expected policy fact and citation present"
+  },
+  {
+    "id": "R09",
+    "question": "What is the minimum account password length?",
+    "answer": "Account passwords must contain at least 12 characters. Employees must never share account passwords.",
+    "citation": "passwords:1",
+    "source": "passwords",
+    "expected": "12 characters",
+    "label": "pass",
+    "reason": "Expected policy fact and citation present"
+  },
+  {
+    "id": "R10",
+    "question": "When must suspected phishing emails be reported?",
+    "answer": "Suspected phishing emails must be reported to the IT security team within one hour. Do not open suspicious attachments.",
+    "citation": "incidents:1",
+    "source": "incidents",
+    "expected": "one hour",
+    "label": "pass",
+    "reason": "Expected policy fact and citation present"
+  }
+]

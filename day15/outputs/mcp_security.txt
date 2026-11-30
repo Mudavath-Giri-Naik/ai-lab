@@ -1,0 +1,14 @@
+HTTP no Authorization header -> 401
+HTTP wrong Bearer token      -> 401
+HTTP correct Bearer token    -> 200
+HTTP authorized tools: ['search_docs', 'search_kb', 'get_ticket', 'create_ticket']
+HTTP authorized search_docs: {   "answer": "Account passwords must contain at least 12 characters. Employees must never share account passwords.",   "citation": "passwords:1" }
+HTTP read-only create_ticket: {   "status": "forbidden" }
+
+stdio get_ticket{'ticket_id': 'invalid'} isError=True -> Error executing tool get_ticket: 1 validation error for Ticket ticket_id   String should match pattern '^T\d{3
+stdio get_ticket{'ticket_id': 'T001; DROP'} isError=True -> Error executing tool get_ticket: 1 validation error for Ticket ticket_id   String should match pattern '^T\d{3
+stdio search_docs{'query': ''} isError=True -> Error executing tool search_docs: 1 validation error for Query query   String should have at least 1 character
+stdio search_docs{'query': '<501 chars>'} isError=True -> Error executing tool search_docs: 1 validation error for Query query   String should have at most 500 characte
+stdio create_ticket{'subject': ''} isError=True -> Error executing tool create_ticket: 1 validation error for Subject subject   String should have at least 1 cha
+stdio get_ticket{} isError=True -> Error executing tool get_ticket: 1 validation error for get_ticketArguments ticket_id   Field required [type=m
+stdio create_ticket{'subject': 'VPN unavailable'} isError=False -> {   "status": "forbidden" }
